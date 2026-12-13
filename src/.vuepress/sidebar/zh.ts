@@ -93,7 +93,6 @@ export const zhSidebar = sidebar({
           prefix: "appendix/",
           children: [
             "platforms.md",
-            "revert-win7-patching.md",
           ],
           icon: "fa-solid fa-book"
         },
@@ -225,14 +224,6 @@ export const zhSidebar = sidebar({
             "README.md",
             "ipc.md",
             "reference.md"
-          ]
-        },
-        {
-          text: "旧版文档",
-          collapsible: true,
-          prefix: "legacy/",
-          children: [
-            "README.md",
           ]
         },
         {

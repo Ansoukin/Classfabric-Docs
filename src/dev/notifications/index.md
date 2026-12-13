@@ -8,9 +8,6 @@
 这篇文章主要讲述如何开发提醒。如果您只是要调整提醒设置的普通用户，请参考[这篇文章](../../app/notifications.md)。
 :::
 
-> [!note]
-> 本文档包含的内容基于提醒 V2 API。如果您正在开发基于提醒 V1 API（已弃用）的插件，请参阅文档[提醒（旧版）](../legacy/notifications/README.md)。
-
 <!-- ??? note "演示视频"
     <video src="../image/index/1724501396690.mp4" muted controls loop></video> -->
 

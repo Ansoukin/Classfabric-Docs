@@ -72,10 +72,6 @@ ClassFabric for Linux 采用 .deb 安装包的形式分发，您在打开安装�
 sudo apt install ./你实际下载的文件名.deb
 ```
 
-@tab Windows 7（不支持）
-
-ClassFabric 2 不支持在 Windows 7 上运行。
-
 ::::
 
 ## 遇到问题？
@@ -88,5 +84,4 @@ ClassFabric 2 不支持在 Windows 7 上运行。
 
 您也可以观看[入门教程视频](https://www.bilibili.com/video/BV1fA4m1A7uZ/)来快速上手本软件。如果您要进一步了解本软件，您可以继续阅读本文档。
 
-[^1]: Windows 7 生命周期策略：<https://learn.microsoft.com/zh-cn/lifecycle/products/windows-7>。Windows 7 ESU 结束支持于 2023/1/10。
 [^2]: 可能会导致应用在更新时卡住无法更新。

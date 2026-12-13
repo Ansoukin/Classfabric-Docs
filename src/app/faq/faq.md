@@ -22,11 +22,7 @@ ClassFabric 会在 Github Releases 发布新版本的“测试版本”（“预
 
 ![1723087458369](../image/faq/1723087458369.png)
 
-出现这种弹窗一般是没安装 .NET 8 运行时。请点击【Download it now】或从[本链接](https://dotnet.microsoft.com/zh-cn/download/dotnet/thank-you/runtime-desktop-8.0.7-windows-x64-installer)下载 .NET 运行时，并运行下载的安装程序安装 .NET 运行时。完成后重新打开本软件即可。
-
-### 关于在 Windows 7 系统的安装与使用
-
-我们已停止对 Windows 7 的支持；如需在 Windows 7 上使用 ClassFabric，请参考[在 Windows 7 中安装 ClassFabric](../setup.md#检查系统需求)。
+出现这种弹窗一般是没安装 .NET 10 运行时。请点击【Download it now】或从[本链接](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)下载 .NET 运行时，并运行下载的安装程序安装 .NET 运行时。完成后重新打开本软件即可。
 
 ## 系统
 

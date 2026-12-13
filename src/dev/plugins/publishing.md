@@ -8,7 +8,7 @@
 
 @tab 一键打包（推荐）
 
-在插件 SDK 1.6.0.5 及以上版本中，您可以在插件项目文件夹使用以下命令一键打包插件，并输出校验和等信息。
+您可以在插件项目文件夹使用以下命令一键打包插件，并输出校验和等信息。
 
 ``` powershell
 dotnet publish -p:CreateCipx=true
@@ -121,16 +121,11 @@ supportedOSPlatforms:
 
 补充后的插件清单文件需要重命名为插件 id，并上传到[插件源仓库]根目录下的[`index/plugins-v2`](https://github.com/ClassIsland/PluginIndex/tree/main/index/plugins-v2)文件夹中。
 
-> [!note]
-> 您按照本方法上架的插件只会出现在 2.x 的插件市场中。要了解如何将您的插件上架到 1.x 的插件市场，[请见下文](#同时发布兼容-classisland-1x-和-classisland-2x-的插件)。
-
 上传完成后，需要向源仓库发起 PR。您的插件将被审核，插件审核通过后即可进入插件市场。相关的下载信息将根据插件清单中的信息添加到插件源中。
 
-## 同时发布兼容 ClassIsland 1.x 和 ClassFabric 2.x 的插件
+## 指定使用的 Release
 
-您可以在将您的插件清单文件添加到 2.x 插件索引目录[`index/plugins-v2`](https://github.com/ClassIsland/PluginIndex/tree/main/index/plugins-v2)的同时将您的插件索引清单文件添加到 1.x 的索引目录[`index/plugins`](https://github.com/ClassIsland/PluginIndex/tree/main/index/plugins)中，实现同时在 1.x 和 2.x 的插件市场上架您的插件。
-
-如果您同时在 Releases 中发布了面向 2.x 版本的 ClassFabric 插件，为了在 1.x 的版本的 ClassFabric 插件市场中下载到支持 1.x ClassFabric 版本的插件，您可能也需要在 1.x 插件索引中的插件清单中指定 `tagPattern` 属性，告诉索引生成器要使用的 Release。例如：
+如果您的仓库中存在多个 Release，可以在插件清单中指定 `tagPattern` 属性，告诉索引生成器要使用符合哪种 Tag 模式的 Release。例如：
 
 ```yaml title="classisland.example.yml" hl_lines="10"
 id: classisland.example
@@ -142,10 +137,8 @@ repoOwner: ClassIsland
 repoName: ExamplePlugins
 assetsRoot: master/HelloWorldPlugin
 artifactName: plugin.cipx
-tagPattern: 1.*.**
+tagPattern: 2.*.**
 
 ```
 
-在这个清单文件中我们设置了 `1.*.**` 的 Tag 模式，这样生成索引的时候就会使用符合这个模式的 Tag 的 Release，用户从 1.x 的插件市场中下载插件时就会从这个 Release 下载。
-
-同理，如果有需要，我们也可以为添加到 2.x 版本的插件索引的清单文件规定要使用的 Release 的 Tag 模式。
+在这个清单文件中设置了 `2.*.**` 的 Tag 模式，生成索引时会使用符合该模式的 Tag 的 Release，用户从插件市场下载插件时就会从这个 Release 下载。
