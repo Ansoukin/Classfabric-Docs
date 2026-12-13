@@ -3,7 +3,7 @@ import { enNavbar, zhNavbar } from "./navbar/index.js";
 import { enSidebar, zhSidebar } from "./sidebar/index.js";
 
 export default hopeTheme({
-  hostname: "https://docs.classisland.tech",
+  hostname: "https://doc.cf.ansoukin.top",
 
   author: {
     name: "ClassFabric 文档",
@@ -38,7 +38,7 @@ export default hopeTheme({
       sidebar: zhSidebar,
 
       //  autocorrect-disable
-      footer: "Copyright (c) 2026 ClassIsland | " +
+      footer: "Copyright (c) 2023-2026 ClassIsland 社区，2026 Ansoukin | " +
           '本文档以 CC BY-NC-SA 4.0 许可协议授权。',
       //  autocorrect-enable
 
@@ -56,7 +56,7 @@ export default hopeTheme({
       // sidebar
       sidebar: enSidebar,
 
-      footer: "Default footer",
+      footer: "Copyright (c) 2023-2026 ClassIsland community, 2026 Ansoukin | Licensed under CC BY-NC-SA 4.0.",
 
       displayFooter: true,
 
