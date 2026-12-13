@@ -38,13 +38,14 @@ AI 编码代理按[自定义面板与头部](./custom.md)中的方式处理：�
 9. 打开已有的条目时不改写已有的值。
 10. 定时器和事件订阅在控件离开可视树时释放。
 11. 新增的界面文字放入资源文件，不新增硬编码字符串。
-12. 遇到排版问题，先查看示例画廊和 CardEditorRecipe。没有合适的控件时，优先补充一个通用控件。确需自定义写法时，遵守文档“自定义面板与头部”中的要求，并在不符合规则的行写 `CUSTOM: 原因` 注释。
-13. 新建编辑器时，先运行 `python tools/automation/new-editor.py <action|trigger> <控件名> <设置类名>` 生成骨架。
-14. 完成后运行 `python tools/automation/check-editors.py`，以它的输出为准。存在错误（E 级）时不得提交。
-15. 自定义控件需要主题资源时，在构造函数中设置 Theme，不在样式 Setter 里用 DynamicResource 设置。
-16. 图标使用 FluentIconKind 枚举名，不使用裸码点。
-17. 不修改 ClassIsland.Core.* 中已有公开类型的签名，只增不改。
-18. 未经开发者同意，不执行 commit 和 push。
+12. 优先使用 Avalonia 和 FluentAvalonia 自带的控件，以及 CardKit 中已有的控件（见文档“原生控件”一节），不自行重新实现已有控件。
+13. 遇到排版问题，先查看示例画廊和 CardEditorRecipe。没有合适的控件时，优先补充一个通用控件。确需自定义写法时，遵守文档“自定义面板与头部”中的要求，并在不符合规则的行写 `CUSTOM: 原因` 注释。
+14. 新建编辑器时，先运行 `python tools/automation/new-editor.py <action|trigger> <控件名> <设置类名>` 生成骨架。
+15. 完成后运行 `python tools/automation/check-editors.py`，以它的输出为准。存在错误（E 级）时不得提交。
+16. 自定义控件需要主题资源时，在构造函数中设置 Theme，不在样式 Setter 里用 DynamicResource 设置。
+17. 图标使用 FluentIconKind 枚举名，不使用裸码点。
+18. 不修改 ClassIsland.Core.* 中已有公开类型的签名，只增不改。
+19. 未经开发者同意，不执行 commit 和 push。
 ```
 
 规则中的第 13、14 条依赖 Python 3，请确认开发环境已经安装。

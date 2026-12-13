@@ -113,6 +113,46 @@ CardKit 是用来搭建卡片面板内容的一组控件。它们位于 `ClassIs
 
 滑块与数字框同步显示。属性有 `Value`、`Minimum`、`Maximum` 和 `Suffix`。拖动时只更新 `Value`，不会重建控件。
 
+## PathBox
+
+选择文件、文件夹或保存位置的输入框。左侧的文本框可以直接输入，右侧是“浏览”按钮。对话框通过 `PlatformServices.FilePickerService` 打开，与应用中其他选取文件的位置保持一致，在需要书签的平台上同样适用。
+
+| 属性 | 说明 |
+| --- | --- |
+| `Path` | 当前路径，默认双向绑定。 |
+| `Kind` | `File`（默认）、`Folder` 或 `SaveFile`。 |
+| `Title` | 选取对话框的标题。 |
+| `Watermark` | 文本框为空时的提示文字。 |
+| `BrowseText` | 浏览按钮上的文字，默认为“浏览…”。 |
+| `FileTypes` | 文件类型过滤，仅 `Kind` 为 `File` 时使用，是代码属性，不能在 XAML 中绑定。 |
+
+```xml
+<ci:PathBox Kind="Folder" Title="选择目标文件夹" Watermark="目标文件夹路径"
+            Path="{Binding DestinationPath}"/>
+```
+
+控件不检查路径是否存在或是否可写，这需要由编辑器完成。路径无效时，按[处理无效输入](./card-editor.md#处理无效输入)的规则处理。
+
+## 原生控件
+
+CardKit 只提供原生控件没有的部分。下面这些需求，请直接使用 Avalonia 和 FluentAvalonia 自带的控件，它们的外观由主题决定，不需要额外设置样式。仓库中已有大量用法，可以作为参考。
+
+| 需求 | 使用的控件 | 要点 |
+| --- | --- | --- |
+| 数值 | `NumericUpDown` | 宽度取 130，用 `FormatString="0"` 控制小数位，设置 `Minimum` 和 `Maximum`。 |
+| 时间 | `TimePicker` | `SelectedTime` 的类型是 `TimeSpan?`，`UseSeconds` 控制是否显示秒。最小宽度由资源 `TimePickerThemeMinWidth` 决定，需要调整时设置该资源。 |
+| 日期 | `CalendarDatePicker` | 通过 `SelectedDate` 读写。 |
+| 多个日期 | `MultipleDateSelector` | 位于 `ClassIsland.Core.Controls`，用于选择若干个日期。 |
+| 颜色 | `ColorPicker` | `Color` 双向绑定，并设置 `AutomationProperties.Name`。 |
+| 开关 | `ToggleSwitch` | 用于两种状态的开关。 |
+| 几种互斥的写法 | `ModeStrip` | 2 到 5 项。 |
+| 常用值 | `ChipGroup` | 点击即设置。 |
+| 选项很多的单选 | `ComboBox` | 项数超过 5 个时使用。 |
+| 滑块 | `SliderBox` | 带数字框，见上文。 |
+| 路径 | `PathBox` | 见上文。 |
+
+录制热键可以使用应用层的 `HotkeyRecorderControl`（位于 `ClassIsland.Controls.TriggerSettingsControls`）。它属于应用层，插件无法引用。
+
 ## 样式类名
 
 | 类名 | 用于 | 效果 |

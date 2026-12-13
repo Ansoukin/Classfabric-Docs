@@ -102,6 +102,11 @@
         "Maximum",
         "Suffix"
       ]
+    },
+    "PathBox": {
+      "use": "选择文件、文件夹或保存位置；文本框可直接输入，右侧为浏览按钮",
+      "properties": "Path（双向）、Kind（File、Folder、SaveFile）、Title、Watermark、BrowseText、FileTypes",
+      "notes": "通过 PlatformServices.FilePickerService 打开对话框；路径是否存在由编辑器校验，路径无效时按“处理无效输入”的规则处理"
     }
   },
   "style_classes": {
@@ -151,5 +156,18 @@
     "DynamicResourceExtension": "Avalonia.Markup.Xaml.MarkupExtensions",
     "SetTextAsync（剪贴板扩展方法）": "Avalonia.Input.Platform.ClipboardExtensions"
   },
-  "icons": "使用 FluentIconKind 枚举名，键名 ic_fluent_<name>_20_regular 对应枚举成员 <Name>Regular；映射表为 ClassIsland.Core/Assets/Fonts/FluentSystemIcons-Resizable.json"
+  "icons": "使用 FluentIconKind 枚举名，键名 ic_fluent_<name>_20_regular 对应枚举成员 <Name>Regular；映射表为 ClassIsland.Core/Assets/Fonts/FluentSystemIcons-Resizable.json",
+  "native_first": "优先使用 Avalonia 和 FluentAvalonia 自带的控件，不自行重新实现。仓库内已有用法可作参考。",
+  "native_controls": {
+    "数值": "NumericUpDown，Width 130，FormatString=\"0\" 控制小数位，设置 Minimum 和 Maximum",
+    "时间": "TimePicker，SelectedTime 为 TimeSpan?，UseSeconds 显示秒；最小宽度由资源 TimePickerThemeMinWidth 决定，示例见 ClassIsland/Views/TimeAdjustmentWindow.axaml",
+    "日期": "CalendarDatePicker，SelectedDate",
+    "多个日期": "MultipleDateSelector（ClassIsland.Core.Controls）",
+    "颜色": "ColorPicker，Color 双向绑定，设置 AutomationProperties.Name，示例见 ClassIsland/Views/SettingPages/AppearanceSettingsPage.axaml",
+    "开关": "ToggleSwitch",
+    "选项": "2 到 5 个互斥写法用 ModeStrip，常用值用 ChipGroup，选项较多时用 ComboBox",
+    "滑块": "SliderBox",
+    "路径": "PathBox",
+    "热键": "HotkeyRecorderControl（应用层 ClassIsland.Controls.TriggerSettingsControls，插件无法引用）"
+  }
 }

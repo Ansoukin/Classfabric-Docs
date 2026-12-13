@@ -56,6 +56,14 @@ this[!ThemeProperty] = new DynamicResourceExtension("ChipListBoxTheme");
 4. 在不符合[检查工具](./tools.md)规则的行末尾，写上 `CUSTOM: 原因` 注释。检查工具会跳过这一行，评审时可以直接看到原因。
 5. 在示例画廊里确认过外观，并且 `check-editors.py` 没有报错。
 
+## 缺少控件时
+
+需要的控件在 CardKit 和[原生控件](./cardkit.md#原生控件)中都找不到时，请按下面的顺序处理：
+
+1. 先确认 Avalonia 和 FluentAvalonia 是否已经提供，仓库里也可能已有类似的用法，不要重复实现。
+2. 确实没有时，直接在自己的编辑器里编写，颜色只用主题资源，并满足下文的要求。
+3. 第二个编辑器也需要同样的控件时，把它提升为 CardKit 控件：放在 `ClassIsland.Core/Controls/Automation/`，在示例画廊中加一个示例，在组件清单中登记，并在 CardKit 文档中补充说明。`ClassIsland.Core` 的类型对插件可见，只能新增，不能修改已有类型的签名。
+
 ## 第 4 级：模板部件
 
 覆盖 `AutomationStepRow` 的模板时，程序依赖下面两个部件名，修改名字会导致功能失效：
