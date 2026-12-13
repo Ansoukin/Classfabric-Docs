@@ -36,7 +36,7 @@ ClassFabric 会在 Github Releases 发布新版本的“测试版本”（“预
 
 这可能是因为 ClassFabric 的自启动项被禁用了，或者被安全软件拦截。您可以在安全软件的相关功能页面检查是否拦截了 ClassFabric 的自启动项目，或者在任务管理器的【启动应用】页面检查相关启动项目是否被禁用。
 
-如果您在【兼容性设置】中设置了以管理员身份运行 ClassFabric，可能也无法通过应用内置的自启动设置自启动。您可以通过安装[以管理员身份自启动](https://github.com/ClassIsland/StartUpAsAdmin)插件创建任务计划解决这个问题。
+如果您在【兼容性设置】中设置了以管理员身份运行 ClassFabric，可能也无法通过应用内置的自启动设置自启动。在 Windows 上，您也可以在【应用设置】→【通用】中启用 **“管理员自启动”**，本应用将通过 Windows 计划任务在登录时以管理员身份启动，启用后常规开机自启会被关闭。您可以通过安装[以管理员身份自启动](https://github.com/ClassIsland/StartUpAsAdmin)插件创建任务计划解决这个问题。
 
 ### ClassFabric 无法置顶到某些窗口上
 

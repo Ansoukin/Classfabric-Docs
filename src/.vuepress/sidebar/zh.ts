@@ -70,6 +70,7 @@ export const zhSidebar = sidebar({
         },
         "notifications.md",
         "weather.md",
+        "language.md",
         "automation.md",
         "plugin.md",
         "uri-navigation.md",
