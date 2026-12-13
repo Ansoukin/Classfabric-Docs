@@ -20,7 +20,7 @@
 
 我们需要在本地安装一个 ClassFabric 实例来测试集控。
 
-**👉️按照指示[下载并安装 ClassIsland 本体](https://github.com/HelloWRC/ClassIsland?tab=readme-ov-file#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)。**
+**👉️按照指示[下载并安装 ClassFabric 本体](https://github.com/HelloWRC/ClassIsland?tab=readme-ov-file#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)。**
 
 !!! tip "如果您之前安装过 ClassFabric，建议您在另一位置安装一个新的实例，并在新的实例中完成本教学的内容。"
 

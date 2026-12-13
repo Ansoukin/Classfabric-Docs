@@ -8,7 +8,7 @@
 
 我们需要在本地安装一个 ClassFabric 实例并编写好您的档案。您可以参考[这篇文档](/app/profile/)编写档案。
 
-**👉️按照指示[下载并安装 ClassIsland 本体](https://github.com/HelloWRC/ClassIsland?tab=readme-ov-file#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)。**
+**👉️按照指示[下载并安装 ClassFabric 本体](https://github.com/HelloWRC/ClassIsland?tab=readme-ov-file#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)。**
 
 **👉️按照指示[编写档案](/app/profile/)。**
 
