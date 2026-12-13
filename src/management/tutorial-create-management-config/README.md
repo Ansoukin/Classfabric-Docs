@@ -18,11 +18,11 @@
 
 ## 在开始之前
 
-我们需要在本地安装一个 ClassIsland 实例来测试集控。
+我们需要在本地安装一个 ClassFabric 实例来测试集控。
 
 **👉️按照指示[下载并安装 ClassIsland 本体](https://github.com/HelloWRC/ClassIsland?tab=readme-ov-file#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)。**
 
-!!! tip "如果您之前安装过 ClassIsland，建议您在另一位置安装一个新的实例，并在新的实例中完成本教学的内容。"
+!!! tip "如果您之前安装过 ClassFabric，建议您在另一位置安装一个新的实例，并在新的实例中完成本教学的内容。"
 
 为了托管我们的集控配置，我们需要在 GitHub 上[新建一个存储库](https://github.com/new)。
 
@@ -52,7 +52,7 @@
 
 ## 编写集控清单
 
-集控清单文件包含了要拉取的集控相关文件的信息和组织的相关信息，相当于一个索引文件。ClassIsland 在加入集控后，会拉取这个文件，并根据此文件中的配置来拉取相关的文件。
+集控清单文件包含了要拉取的集控相关文件的信息和组织的相关信息，相当于一个索引文件。ClassFabric 在加入集控后，会拉取这个文件，并根据此文件中的配置来拉取相关的文件。
 
 **👉️新建一个文件，并命名为`manifest.json`。**
 
@@ -76,9 +76,9 @@
 
 我们要将当前的更改提交到 GitHub 上。提交完成后，我们就能在 GitHub 上看到我们的文件了。
 
-接下来回到本地，我们在 ClassIsland 安装目录中新建一个集控配置文件，来告诉 ClassIsland 实例应该从哪里拉取集控清单。
+接下来回到本地，我们在 ClassFabric 安装目录中新建一个集控配置文件，来告诉 ClassFabric 实例应该从哪里拉取集控清单。
 
-**👉️在 ClassIsland 安装文件夹中新建一个文件，并命名为`ManagementPreset.json`，并用本地文本编辑器打开。**
+**👉️在 ClassFabric 安装文件夹中新建一个文件，并命名为`ManagementPreset.json`，并用本地文本编辑器打开。**
 
 **👉将以下文本粘贴到`ManagementPreset.json`中，并将`ManifestUrlTemplate`字段中用户名部分替换成你的 GitHub 用户名。**
 
@@ -90,11 +90,11 @@
 }
 ```
 
-编辑好集控配置后，我们就可以将这个文件导入到 ClassIsland 实例中了。
+编辑好集控配置后，我们就可以将这个文件导入到 ClassFabric 实例中了。
 
-**👉运行 ClassIsland。**
+**👉运行 ClassFabric。**
 
-如果您是第一次运行 ClassIsland，此时 ClassIsland 会弹出欢迎向导。
+如果您是第一次运行 ClassFabric，此时 ClassFabric 会弹出欢迎向导。
 
 **👉同意许可协议，然后点击【加入集控】按钮。**
 
@@ -110,7 +110,7 @@
 
 **👉在 ID 一栏填入`TEST`**
 
-ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您可以将自定义 id 设置为班级名、教室编号等易于识别的名称。
+ID 在此处可以标识 ClassFabric 实例。在后续的实际应用中，您可以将自定义 id 设置为班级名、教室编号等易于识别的名称。
 
 **👉点击【连接】按钮。**
 
@@ -144,7 +144,7 @@ ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您�
 
 **👉将[此处](https://gist.github.com/HelloWRC/a0d817648c8f65f26e7d1ab3eb762917/raw/ff6867942311c0c297e90710ab5cd7d147ae98eb/classplans.json)的文件内容复制到`classplans.json`**
 
-这些文件分别存储了科目、时间表和课表信息。尽管这些文件仍然以 ClassIsland 档案文件格式存储，但在加载时只会加载相应的部分。您也可以上传并使用自己的档案文件。
+这些文件分别存储了科目、时间表和课表信息。尽管这些文件仍然以 ClassFabric 档案文件格式存储，但在加载时只会加载相应的部分。您也可以上传并使用自己的档案文件。
 
 如何拆分档案文件,您可以参考[这篇文档](tutorial-partition-management-config.md)。
 
@@ -170,23 +170,23 @@ ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您�
 }
 ```
 
-在我们刚刚添加的内容中，包含了 3 个 url，以及对应 url 的版本。这些 url 分别指向我们存储到 GitHub 仓库上的科目、时间表和课表信息。这些字段被称为[`ReVersionString`](configure.md#reversionstring)，可以存储 url 和对应 url 的版本。在 ClassIsland 拉取清单时，只有在检测到 url 版本比本地存储的版本更新时，才会更新相关数据。
+在我们刚刚添加的内容中，包含了 3 个 url，以及对应 url 的版本。这些 url 分别指向我们存储到 GitHub 仓库上的科目、时间表和课表信息。这些字段被称为[`ReVersionString`](configure.md#reversionstring)，可以存储 url 和对应 url 的版本。在 ClassFabric 拉取清单时，只有在检测到 url 版本比本地存储的版本更新时，才会更新相关数据。
 
 ::: warning
-在修改这些字段的 url，或者这些字段的 url 指向的内容时，请务必记得增加版本数，否则 ClassIsland 实例可能不会更新这些数据。
+在修改这些字段的 url，或者这些字段的 url 指向的内容时，请务必记得增加版本数，否则 ClassFabric 实例可能不会更新这些数据。
 :::
 
 **👉️在编辑器【Git】工具窗口中提交更改。**
 
-**👉️重启 ClassIsland 实例。**
+**👉️重启 ClassFabric 实例。**
 
-如果前面的步骤没有差错，ClassIsland 会自动拉取档案。您可以在启动应用后，进入【档案编辑】界面，查看拉取的档案。
+如果前面的步骤没有差错，ClassFabric 会自动拉取档案。您可以在启动应用后，进入【档案编辑】界面，查看拉取的档案。
 
 ![1715490985052](../image/tutorial-create-management-config/1715490985052.png)
 
 ## 应用 url 模板
 
-我们刚刚成功地完成了集控档案的分发。然而在实际情况下，我们在将集控部署到多台设备上时，还需要为每台设备分配不同的课表等信息。在这里我们可以在清单文件的 url 中填入 url 模板，以让 ClassIsland 实例在获取信息时将模板替换成对应的信息。
+我们刚刚成功地完成了集控档案的分发。然而在实际情况下，我们在将集控部署到多台设备上时，还需要为每台设备分配不同的课表等信息。在这里我们可以在清单文件的 url 中填入 url 模板，以让 ClassFabric 实例在获取信息时将模板替换成对应的信息。
 
 比如我们有这样一个 url：
 
@@ -194,13 +194,13 @@ ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您�
 https://example.com/client/{id}/policy.json
 ```
 
-其中的`{id}`是一个 url 模板，它告诉 ClassIsland 在请求这个 url 时，要将这个模板替换成当前的集控 id。按照本教程设定的的 id`TEST`，在请求时刚刚的 url 会被处理成这样：
+其中的`{id}`是一个 url 模板，它告诉 ClassFabric 在请求这个 url 时，要将这个模板替换成当前的集控 id。按照本教程设定的的 id`TEST`，在请求时刚刚的 url 会被处理成这样：
 
 ``` plaintext
 https://example.com/client/TEST/policy.json
 ```
 
-我们可以用利用这一个特性，为每一台设备上的 ClassIsland 实例指派不同的 id，以在 ClassIsland 获取清单文件时，通过将清单中 url 中的模板替换成实例的 id 来实现向不同的设备分配不同的课表配置。
+我们可以用利用这一个特性，为每一台设备上的 ClassFabric 实例指派不同的 id，以在 ClassFabric 获取清单文件时，通过将清单中 url 中的模板替换成实例的 id 来实现向不同的设备分配不同的课表配置。
 
 要了解更多关于 Url 模板的用法，可以看看[这篇文档](client-identify.md#url-template)。
 
@@ -232,11 +232,11 @@ https://example.com/client/TEST/policy.json
 }
 ```
 
-在刚刚的修改中，我们为课表源项目添加了 url 模板，这样在获取课表时可以按照 id 获取对应的课表。同时我们增加了版本号`Version`，以告诉 ClassIsland 这个项目已经更新，需要重新获取。
+在刚刚的修改中，我们为课表源项目添加了 url 模板，这样在获取课表时可以按照 id 获取对应的课表。同时我们增加了版本号`Version`，以告诉 ClassFabric 这个项目已经更新，需要重新获取。
 
 **👉️在编辑器【Git】工具窗口中提交更改。**
 
-**👉️重启 ClassIsland 实例。**
+**👉️重启 ClassFabric 实例。**
 
 现在我们已经成功地添加了模板。您可以试着先[退出集控](connect-to-mgmt-server.md#exit)，然后再以`HELLO`的 id 加入集控。您可以看到应用已经拉取了不同的课表。
 
@@ -254,7 +254,7 @@ https://example.com/client/TEST/policy.json
 }
 ```
 
-上面是一个简单的[策略文件](policy.md)，告诉 ClassIsland 应该禁止编辑设置文件。
+上面是一个简单的[策略文件](policy.md)，告诉 ClassFabric 应该禁止编辑设置文件。
 
 **👉在`manifest.json`中替换以下高亮代码，并将所有 url 中中用户名部分替换成你的 GitHub 用户名。**
 
@@ -286,7 +286,7 @@ https://example.com/client/TEST/policy.json
 
 **👉️在编辑器【Git】工具窗口中提交更改。**
 
-**👉️重启 ClassIsland 实例。**
+**👉️重启 ClassFabric 实例。**
 
 在重启应用后打开设置界面，您可以看到设置编辑功能已被禁用。
 

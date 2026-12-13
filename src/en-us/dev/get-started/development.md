@@ -1,4 +1,4 @@
-# 配置 ClassIsland **本体**开发环境
+# 配置 ClassFabric **本体**开发环境
 
 ## 开发环境
 

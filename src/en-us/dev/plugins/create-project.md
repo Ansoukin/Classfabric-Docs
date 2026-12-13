@@ -1,12 +1,12 @@
 # 开始编写插件
 
-本文章将介绍如何创建、调试并运行 ClassIsland 的插件项目。
+本文章将介绍如何创建、调试并运行 ClassFabric 的插件项目。
 
 ::: warning
 本文章所涉及内容仍在开发中，随时可能发生变动。请注意关注文档更变。
 :::
 
-在开始之前，您需要按照[设置 ClassIsland 插件开发环境](../get-started/development-plugins.md)的指引设置插件开发环境。
+在开始之前，您需要按照[设置 ClassFabric 插件开发环境](../get-started/development-plugins.md)的指引设置插件开发环境。
 
 ## 使用模板
 
@@ -29,7 +29,7 @@
     ![1721876680236](image/create-project/1721876680236.png)
 
     ::: info 使用预览版 SDK
-    您可以通过添加 GitHub Packages 源来获取从 GitHub Actions 构建的最新的 SDK 包。您需要按照[此文章](https://docs.github.com/zh/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)的方法创建 GitHub 个人访问令牌（classic），并至少赋予 `read:packages` 权限。然后使用以下命令添加 ClassIsland 的 GitHub Packages Nuget 源：
+    您可以通过添加 GitHub Packages 源来获取从 GitHub Actions 构建的最新的 SDK 包。您需要按照[此文章](https://docs.github.com/zh/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)的方法创建 GitHub 个人访问令牌（classic），并至少赋予 `read:packages` 权限。然后使用以下命令添加 ClassFabric 的 GitHub Packages Nuget 源：
 
     ``` shell
     dotnet nuget add source --username（你的用户名） --password（你的 GitHub 个人访问令牌） --store-password-in-clear-text --name github "https://nuget.pkg.github.com/ClassIsland/index.json"
@@ -70,7 +70,7 @@
 | -- | -- | -- | -- |
 | id | `string` | **是** | 插件的唯一 id |
 | entranceAssembly | `string` | **是** | 插件入口程序集。在加载插件时将从这个程序集中查找插件入口点。 |
-| apiVersion | `Version` | **是** | 此插件面向的 ClassIsland 版本。此插件将只能在高于此版本的 ClassIsland 上工作。 |
+| apiVersion | `Version` | **是** | 此插件面向的 ClassFabric 版本。此插件将只能在高于此版本的 ClassFabric 上工作。 |
 | name | `string` | 否 | 插件显示名称 |
 | description | `string` | 否 | 插件描述 |
 | url | `string` | 否 | 插件主页 Url |
@@ -172,7 +172,7 @@ using System.Windows;
 
 ## 配置启动项目
 
-需要以 ClassIsland 本体为载体以运行和调试插件。
+需要以 ClassFabric 本体为载体以运行和调试插件。
 
 
 :::tabs
@@ -182,9 +182,9 @@ using System.Windows;
 ![1721876856393](image/create-project/1721876856393.png)
 2. 新建【可执行文件】启动项目。
 ![1721876883260](image/create-project/1721876883260.png)
-3. 在【可执行文件】一栏中填写在[配置插件开发环境](../get-started/development-plugins.md#克隆并构建-classisland)中构建的 ClassIsland 可执行文件路径
-4. 将【工作目录】一栏设置为 ClassIsland 可执行文件路径的文件夹。
-5. 在【命令行参数】一栏填入以下命令行参数，让 ClassIsland 启动时从当前插件的输出目录中加载插件：
+3. 在【可执行文件】一栏中填写在[配置插件开发环境](../get-started/development-plugins.md#克隆并构建-classisland)中构建的 ClassFabric 可执行文件路径
+4. 将【工作目录】一栏设置为 ClassFabric 可执行文件路径的文件夹。
+5. 在【命令行参数】一栏填入以下命令行参数，让 ClassFabric 启动时从当前插件的输出目录中加载插件：
 ```plaintext
 -epp（你当前插件项目的输出目录，如 E:\Coding\ExamplePlugins\HelloWorldPlugin\bin\Debug\net8.0-windows）
 ```
@@ -209,12 +209,12 @@ using System.Windows;
 }
 ```
 
-1. 将这里替换为在[配置插件开发环境](../get-started/development-plugins.md#克隆并构建-classisland)中构建的 ClassIsland 可执行文件路径。
+1. 将这里替换为在[配置插件开发环境](../get-started/development-plugins.md#克隆并构建-classisland)中构建的 ClassFabric 可执行文件路径。
 2. 将参数替换为你当前插件项目的输出目录，如 `E:\\Coding\\ExamplePlugins\\HelloWorldPlugin\\bin\\Debug\\net8.0-windows`
-3. 将这里替换为[配置插件开发环境](../get-started/development-plugins.md#克隆并构建-classisland)中构建的 ClassIsland 可执行文件路径的文件夹。
+3. 将这里替换为[配置插件开发环境](../get-started/development-plugins.md#克隆并构建-classisland)中构建的 ClassFabric 可执行文件路径的文件夹。
 :::
 
-以上配置步骤完成后，关闭【启动配置文件】窗口，然后切换到刚刚添加的启动配置文件，启动调试。如果没有差错，您可以看到 ClassIsland 正常启动，并弹出了由插件显示的提示框。
+以上配置步骤完成后，关闭【启动配置文件】窗口，然后切换到刚刚添加的启动配置文件，启动调试。如果没有差错，您可以看到 ClassFabric 正常启动，并弹出了由插件显示的提示框。
 
 ![1721874637367](image/create-project/1721874637367.png)
 

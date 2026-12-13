@@ -6,7 +6,7 @@ The page for setting up class schedules, timetables, and subjects.
 
 You can manually create class schedules and timetables, or directly drag your school's schedule into the profile editing window to import it.
 
-In ClassIsland, the class schedule displayed on the main interface can be edited here. These schedules can be automatically activated under certain conditions or manually activated. The schedule also requires a timetable to inform the software when classes start and end. The timetable should be set according to the actual schedule of the school and can be reused by multiple schedules (as shown in the figure below).
+In ClassFabric, the class schedule displayed on the main interface can be edited here. These schedules can be automatically activated under certain conditions or manually activated. The schedule also requires a timetable to inform the software when classes start and end. The timetable should be set according to the actual schedule of the school and can be reused by multiple schedules (as shown in the figure below).
 
 ```mermaid
 graph TD 

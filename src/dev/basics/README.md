@@ -1,12 +1,12 @@
 # 基础知识
 
-本文将介绍在进行 ClassIsland 相关开发时需要了解的一部分基础概念。
+本文将介绍在进行 ClassFabric 相关开发时需要了解的一部分基础概念。
 
 <a id="dependency-injection"></a>
 
 ## 依赖注入
 
-ClassIsland 使用了依赖注入设计模式，在开始 ClassIsland 本体或插件开发前我们强烈建议您先了解[ClassIsland 中的依赖注入](./dependency-injection.md)。
+ClassFabric 使用了依赖注入设计模式，在开始 ClassFabric 本体或插件开发前我们强烈建议您先了解[ClassFabric 中的依赖注入](./dependency-injection.md)。
 
 <a id="xml-namespace"></a>
 
@@ -34,7 +34,7 @@ ClassIsland 使用了依赖注入设计模式，在开始 ClassIsland 本体或�
 - ClassIsland.Core.Commands
 - ClassIsland.Core.Abstractions.Controls
 
-如果您要对 ClassIsland 本体进行修改，在 `ClassIsland` 程序集下的命名空间，需要手动按照 CLR 命名空间进行引用：
+如果您要对 ClassFabric 本体进行修改，在 `ClassIsland` 程序集下的命名空间，需要手动按照 CLR 命名空间进行引用：
 
 ``` xml hl_lines="4"
 <ci:MyWindow x:Class="ClassIsland.Views.FeatureDebugWindow"
@@ -47,4 +47,4 @@ ClassIsland 使用了依赖注入设计模式，在开始 ClassIsland 本体或�
 
 ## 日志
 
-有些时候我们需要向日志中写入一些信息，以便于调试或记录运行时状态。我们建议插件开发者使用统一的由 ClassIsland 提供的日志记录器来记录日志。您可以查看文章[记录日志](./logging.md)来了解如何在 ClassIsland 中使用日志记录器。
+有些时候我们需要向日志中写入一些信息，以便于调试或记录运行时状态。我们建议插件开发者使用统一的由 ClassFabric 提供的日志记录器来记录日志。您可以查看文章[记录日志](./logging.md)来了解如何在 ClassFabric 中使用日志记录器。

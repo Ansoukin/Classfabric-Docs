@@ -1,6 +1,6 @@
 # 设置页面
 
-ClassIsland 允许插件在设置窗口注册自定义的设置页面。本文将主要介绍如何创建和注册自定义的设置页面。
+ClassFabric 允许插件在设置窗口注册自定义的设置页面。本文将主要介绍如何创建和注册自定义的设置页面。
 
 ## 创建设置页面
 
@@ -96,7 +96,7 @@ public partial class ExampleSettingsPage : SettingsPageBase
 
 | 值 | 类别 | 说明 |
 | -- | -- | -- |
-| SettingsPageCategory.Internal | 内部设置页面 | ClassIsland 内置的设置页面，不建议插件注册的设置页面使用此类别。 |
+| SettingsPageCategory.Internal | 内部设置页面 | ClassFabric 内置的设置页面，不建议插件注册的设置页面使用此类别。 |
 | SettingsPageCategory.External | 扩展设置页面 | 一般用于插件注册设置页面。 |
 | SettingsPageCategory.About | 关于页面 | 显示关于信息的设置页面。 |
 | SettingsPageCategory.Debug | 调试页面 | 用于调试的页面，当调试菜单关闭时，不会显示这些界面。 |

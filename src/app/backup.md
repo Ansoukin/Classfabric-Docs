@@ -11,11 +11,11 @@ tag:
 
 # 应用数据备份
 
-本文章主要描述 ClassIsland 内置的备份功能，以及如何手动备份和恢复应用数据。
+本文章主要描述 ClassFabric 内置的备份功能，以及如何手动备份和恢复应用数据。
 
 ![备份页](image/backup/备份页.png)
 
-ClassIsland 内置了应用数据备份功能，可以在[【应用设置】->【存储】](classisland://app/settings/storage)中查看和调整相关设置。
+ClassFabric 内置了应用数据备份功能，可以在[【应用设置】->【存储】](classisland://app/settings/storage)中查看和调整相关设置。
 
 进行备份时，会将以下文件和文件夹复制到`./Backups/Backup_<时间>`文件夹下：
 
@@ -29,11 +29,11 @@ ClassIsland 内置了应用数据备份功能，可以在[【应用设置】->�
 
 ## 自动备份
 
-ClassIsland 默认会每隔 7 天进行一次自动备份，并将备份文件保存到`./Backups/Auto_Backup_<时间>`文件夹下。默认仅保留最近 16 次自动备份，手动备份和更新备份产生的备份文件不受影响。
+ClassFabric 默认会每隔 7 天进行一次自动备份，并将备份文件保存到`./Backups/Auto_Backup_<时间>`文件夹下。默认仅保留最近 16 次自动备份，手动备份和更新备份产生的备份文件不受影响。
 
 ## 版本更新时自动备份
 
-ClassIsland 在版本更新时，会自动将应用数据备份到`./Backups/Update_Backup_<应用版本>_<时间>`文件夹下。
+ClassFabric 在版本更新时，会自动将应用数据备份到`./Backups/Update_Backup_<应用版本>_<时间>`文件夹下。
 
 ## 恢复备份
 

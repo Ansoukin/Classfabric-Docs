@@ -1,4 +1,4 @@
-# 配置 ClassIsland **插件**开发环境
+# 配置 ClassFabric **插件**开发环境
 
 ::: warning
 本文档待补充。
@@ -16,9 +16,9 @@
 - [Visual Studio 2022](https://visualstudio.microsoft.com/)，包括【.NET 桌面开发】工作负载
 - [Git](https://git-scm.com/)
 
-## 克隆并构建 ClassIsland
+## 克隆并构建 ClassFabric
 
-开发插件的过程中需要使用 ClassIsland 源码以构建 ClassIsland 本体的可执行文件，以用于运行和调试插件。
+开发插件的过程中需要使用 ClassFabric 源码以构建 ClassFabric 本体的可执行文件，以用于运行和调试插件。
 
 ::: note 为什么不使用 Releases 中发布的可执行文件
 Release 版本的构建无法使用热重载（包括 XAML 热重载）功能，调试起来很麻烦。
@@ -46,7 +46,7 @@ gh repo clone ClassIsland/ClassIsland
 ```
 :::
 
-克隆完成后，运行以下命令进入 ClassIsland 源代码目录。
+克隆完成后，运行以下命令进入 ClassFabric 源代码目录。
 
 ``` shell
 cd ClassIsland
@@ -60,17 +60,17 @@ git checkout dev    # 签出到 dev 分支
 # git checkout 1.4.3.0
 ```
 
-然后在 Powershell 运行以下命令构建 ClassIsland：
+然后在 Powershell 运行以下命令构建 ClassFabric：
 
 ``` powershell
 dotnet build -c Debug -p:Version=$(git describe --tags --abbrev=0)
 ```
 
-这样就获得了 ClassIsland 的 Debug 构建。构建默认输出在 `（项目文件夹\ClassIsland\bin\Debug\net8.0-windows）`下。
+这样就获得了 ClassFabric 的 Debug 构建。构建默认输出在 `（项目文件夹\ClassIsland\bin\Debug\net8.0-windows）`下。
 
 ## 更新
 
-如果 ClassIsland 发布了新版本，或您更新了插件 SDK，在这种情况下需要更新 ClassIsland 仓库。要更新仓库，请先拉取，然后重新进行构建。
+如果 ClassFabric 发布了新版本，或您更新了插件 SDK，在这种情况下需要更新 ClassFabric 仓库。要更新仓库，请先拉取，然后重新进行构建。
 
 ``` shell
 git pull

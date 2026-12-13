@@ -2,10 +2,10 @@
 icon: code-commit
 ---
 
-# 向 ClassIsland 文档做贡献
+# 向 ClassFabric 文档做贡献
 
 ::: warning 注意
-本文章是面向 _**ClassIsland 文档**_ 贡献者的贡献指南。如果您要为 **ClassIsland 本体** 做出贡献，请参阅 [ClassIsland 贡献指南](https://github.com/ClassIsland/ClassIsland/blob/master/CONTRIBUTING.md)。
+本文章是面向 _**ClassFabric 文档**_ 贡献者的贡献指南。如果您要为 **ClassFabric 本体** 做出贡献，请参阅 [ClassIsland 贡献指南](https://github.com/ClassIsland/ClassIsland/blob/master/CONTRIBUTING.md)。
 :::
 
 <img src="./image/contributing/Firefly_Sticker_01.png"

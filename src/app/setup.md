@@ -9,68 +9,40 @@ tag:
 
 # 安装与开始
 
-本文将介绍如何安装与开始使用 ClassIsland。
+本文将介绍如何安装与开始使用 ClassFabric。
 
 ## 检查系统需求
 
 首先，确保您的设备满足以下任意一条系统要求：
 
-- Windows 10 及以上版本的系统，x86_64 或 ARM 架构，且安装了[.NET 8.0 桌面运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet/thank-you/runtime-desktop-8.0.7-windows-x64-installer)
+- Windows 10 及以上版本的系统，x86_64 或 ARM 架构，且安装了[.NET 10.0 桌面运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)
 - macOS Big Sur 11 或更高版本
-- Debian 10（或其衍生版本）或更高版本
+- Debian 10（或其衍生版本）或更高版本，使用 X11 显示服务（不支持 Wayland）
 
 ::: note 对 Windows 7 系统的支持
-由于 Windows 7 已于 2020 年 1 月 14 日结束支持，ClassIsland 2 不再支持在 Windows 7 上运行。如果您仍在使用 Windows 7，可以从[这里](https://www.classisland.tech/download/v1)下载适用于 Windows 7 的 ClassIsland 1.6.0.5 版本。但请注意该版本不会再收到任何更新，可能存在未修复的安全漏洞和兼容性问题。建议您升级到受支持的操作系统以获得更好的性能与安全性。对于在不受支持系统上运行 ClassIsland 时出现的任何问题，我们将不提供技术支持。
+由于 Windows 7 已于 2020 年 1 月 14 日结束支持，ClassFabric 不再支持在 Windows 7 上运行。建议您升级到受支持的操作系统，以获得更好的性能与安全性。对于在不受支持的系统上运行 ClassFabric 时出现的任何问题，我们将不提供技术支持。
 :::
 
 除此以外，您的设备还需满足以下推荐性要求：
 
 - 4GB 及以上的运行内存
 
-ClassIsland 的部分功能只在部分平台上可用，详细可见文章[平台功能](./appendix/platforms.md)。
+ClassFabric 的部分功能只在部分平台上可用，详细可见文章[平台功能](./appendix/platforms.md)。
 
 ## 下载应用本体
 
 ::: note 高级
 
-如果您想体验最新功能，可以前往[GitHub Actions](https://github.com/ClassIsland/ClassIsland/actions/workflows/build_release.yml)下载带有最新变更的构建。如果您想自行构建 ClassIsland，请参考[开发文档](../dev/get-started/development.md)。
+如果您想体验最新功能，可以前往 [GitHub Releases](https://github.com/Ansoukin/ClassFabric/releases) 下载测试版本。如果您想自行构建 ClassFabric，请参考[开发文档](../dev/get-started/development.md)。
 :::
 
-您可以通过多种渠道下载到 ClassIsland。
+您可以通过以下渠道下载 ClassFabric。
 
-### 官网下载（推荐）
+- [**ClassFabric 官网（推荐）**](https://cf.ansoukin.top/download)
+- [GitHub Releases 最新正式版](https://github.com/Ansoukin/ClassFabric/releases/latest)
+- [GitHub Releases 全部版本（包含测试版，不建议在正式生产环境下使用）](https://github.com/Ansoukin/ClassFabric/releases)
 
-对于普通用户，可以在以下渠道下载到本应用，请根据自身网络环境选择合适的渠道。
-
-- [**ClassIsland 官网（推荐）**](https://classisland.tech/download)
-- [GitHub Releases 最新正式版](http://github.com/ClassIsland/ClassIsland/releases/latest)
-- [GitHub Releases 最新测试版（不建议在正式生产环境下使用）](http://github.com/ClassIsland/ClassIsland/releases)
-
-<a id="third-party-downloads"></a>
-::: note 其它下载渠道
-
-如果您的网络环境不支持您从以上渠道下载，您可以通过下列的非官方镜像下载，然后通过内置的应用更新升级到最新版本。
-
-| 下载链接 | 密码 | 来源 |
-|:--:|:--:|:--:|
-| <https://wwz.lanzouv.com/b00tao8lwb> | 0556 | [MC_Sky](https://bilibili.com/read/cv35699004) |
-| <https://pan.quark.cn/s/40d1dca97c3d> | | |
-
-感谢以上提供镜像的同学。
-:::
-
-### 应用市场下载
-
-您也可以在以下应用市场搜索“ClassIsland”下载本应用：
-
-- UOS 应用商店
-
-### 包管理器下载
-
-您也可以在支持的操作系统上安装以下社区维护的包来安装本应用：
-
-- [classisland-bin](https://aur.archlinux.org/packages/classisland-bin)^AUR^
-- [classisland](https://aur.archlinux.org/packages/classisland)^AUR^
+Windows 版本分为“依赖框架”和“含运行时”两种构建。“依赖框架”版本需要先安装 .NET 10.0 桌面运行时，“含运行时”版本已包含运行时。
 
 ## 安装应用
 
@@ -88,13 +60,13 @@ ClassIsland 的部分功能只在部分平台上可用，详细可见文章[平�
 
 @tab macOS 安装版（.pkg）
 
-ClassIsland for Mac 采用 .pkg 安装包的形式分发，您在打开安装包后根据指引即可完成安装。
+ClassFabric for Mac 采用 .pkg 安装包的形式分发，您在打开安装包后根据指引即可完成安装。
 
 @tab Linux 安装版（.deb）
 
-ClassIsland for Linux 采用 .deb 安装包的形式分发，您在打开安装包后根据指引即可完成安装。在部分系统（如统信 UOS 上）您可能需要启用开发者模式才能从 .deb 包安装 ClassIsland。
+ClassFabric for Linux 采用 .deb 安装包的形式分发，您在打开安装包后根据指引即可完成安装。在部分系统（如统信 UOS 上）您可能需要启用开发者模式才能从 .deb 包安装 ClassFabric。
 
-您也可以使用以下命令安装 ClassIsland:
+您也可以使用以下命令安装 ClassFabric:
 
 ``` bash
 sudo apt install ./你实际下载的文件名.deb
@@ -102,7 +74,7 @@ sudo apt install ./你实际下载的文件名.deb
 
 @tab Windows 7（不支持）
 
-ClassIsland 2 不支持在 Windows 7 上运行。
+ClassFabric 2 不支持在 Windows 7 上运行。
 
 ::::
 

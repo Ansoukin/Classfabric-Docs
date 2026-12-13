@@ -1,10 +1,10 @@
 # 开始编写插件
 
-本文章将介绍如何创建、调试并运行 ClassIsland 的插件项目。
+本文章将介绍如何创建、调试并运行 ClassFabric 的插件项目。
 
 ## 设置开发环境
 
-在开始之前，您需要按照[设置 ClassIsland 插件开发环境](../get-started/development-plugins.md)的指引设置插件开发环境。
+在开始之前，您需要按照[设置 ClassFabric 插件开发环境](../get-started/development-plugins.md)的指引设置插件开发环境。
 
 ## 创建项目
 
@@ -61,7 +61,7 @@ MyPlugin
 | -- | -- | -- | -- |
 | id | `string` | **是** | 插件的唯一 id |
 | entranceAssembly | `string` | **是** | 插件入口程序集。在加载插件时将从这个程序集中查找插件入口点。 |
-| apiVersion | `Version` | **是** | 此插件面向的 ClassIsland 版本。此插件将只能在高于此版本的 ClassIsland 上工作。 |
+| apiVersion | `Version` | **是** | 此插件面向的 ClassFabric 版本。此插件将只能在高于此版本的 ClassFabric 上工作。 |
 | name | `string` | 否 | 插件显示名称 |
 | description | `string` | 否 | 插件描述 |
 | url | `string` | 否 | 插件主页 Url |

@@ -1,6 +1,6 @@
 # 组件
 
-组件是在 ClassIsland 主界面上显示信息的单元，若干个组件可以组成 ClassIsland 主界面上显示的内容。您可以通过开发组件的方式，丰富 ClassIsland 的主界面。
+组件是在 ClassFabric 主界面上显示信息的单元，若干个组件可以组成 ClassFabric 主界面上显示的内容。您可以通过开发组件的方式，丰富 ClassFabric 的主界面。
 
 ::: info
 这篇文章主要讲述如何开发组件。如果您只是要调整主界面组件的普通用户，请参考[这篇文章](../app/basic.md#组件)。
@@ -138,7 +138,7 @@ public partial class MyComponentSettingsControl : ComponentBase<MySettingsClass>
 }
 ```
 
-最后更新注册代码，在调用的注册方法的第二个泛型参数填入设置控件类别，告诉 ClassIsland 这个组件有一个与之对应的设置控件。
+最后更新注册代码，在调用的注册方法的第二个泛型参数填入设置控件类别，告诉 ClassFabric 这个组件有一个与之对应的设置控件。
 
 ```cs hl_lines="3"
 public void OnServiceConfiguring(HostBuilderContext context, IServiceCollection services) {

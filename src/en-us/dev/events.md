@@ -1,14 +1,14 @@
 # 事件
 
-事件是相应 ClassIsland 生命周期变化和课表状态改变的重要方式。
+事件是相应 ClassFabric 生命周期变化和课表状态改变的重要方式。
 
-.NET 通用主机和 ClassIsland 提供了一系列的事件，您可以通过调取对应的服务等方式订阅这些事件。
+.NET 通用主机和 ClassFabric 提供了一系列的事件，您可以通过调取对应的服务等方式订阅这些事件。
 
 ## 生命周期
 
 :::details 生命周期事件示意图
 
-以下是 ClassIsland 的生命周期及事件触发的示意图：
+以下是 ClassFabric 的生命周期及事件触发的示意图：
 
 ```mermaid
 flowchart TD

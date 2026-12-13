@@ -19,7 +19,7 @@ icon(args)
 
 ## 图标类型
 
-ClassIsland 目前内置了对以下图标类型的支持：
+ClassFabric 目前内置了对以下图标类型的支持：
 
 | 图标类型 | 图标源类型 | 说明 |
 | -------- | --------- | ---- |
@@ -101,7 +101,7 @@ var iconSource2 = IconExpressionHelper.TryParseOrNull("fluent(\uE9B0)");
 
 ## 注册自定义图标类型
 
-除了使用 ClassIsland 内置的图标类型，我们还可以注册自定义的图标类型。图标类型提供方本质上是一个用于生成 `IconSource` 对应派生类的工厂方法，只需处理图标表达式的参数，返回对应的图标源即可。
+除了使用 ClassFabric 内置的图标类型，我们还可以注册自定义的图标类型。图标类型提供方本质上是一个用于生成 `IconSource` 对应派生类的工厂方法，只需处理图标表达式的参数，返回对应的图标源即可。
 
 要注册图标表达式，只需调用 [`IconExpressionHelper.RegisterHandler`](https://api.docs.classisland.tech/api/ClassIsland.Core.Helpers.UI.IconExpressionHelper.html?q=IconExpressionHelper#ClassIsland_Core_Helpers_UI_IconExpressionHelper_RegisterHandler_System_String_System_Func_System_String___FluentAvalonia_UI_Controls_IconSource__) 方法，传入图标类型名称和对应的工厂方法即可。工厂方法的参数是一个字符串数组，返回一个基于 `IconSource` 的目标图标对象。当解析失败时，可返回一个空值。例如：
 

@@ -4,7 +4,7 @@ author: Hello8693
 
 # 迁移课表
 
-ClassIsland 提供一个转换配置文件用的在线工具，可以方便地将其他课程表软件的课表配置转换为 ClassIsland 档案文件。
+ClassFabric 提供一个转换配置文件用的在线工具，可以方便地将其他课程表软件的课表配置转换为 ClassFabric 档案文件。
 
 转换工具已经部署在 [https://migrate.classisland.tech/](https://migrate.classisland.tech/) 上，可以直接访问使用。
 

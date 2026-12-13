@@ -1,14 +1,14 @@
 # 依赖注入
 
-ClassIsland 使用了依赖注入设计模式，使用了控制反转（IoC）容器[Microsoft.Extensions.Hosting](https://learn.microsoft.com/zh-cn/dotnet/core/extensions/generic-host)作为依赖注入的实现。通过在主机注册服务，您可以在应用各处通过构造函数注入或服务定位器模式（即直接获取）来便捷地使用这些服务。
+ClassFabric 使用了依赖注入设计模式，使用了控制反转（IoC）容器[Microsoft.Extensions.Hosting](https://learn.microsoft.com/zh-cn/dotnet/core/extensions/generic-host)作为依赖注入的实现。通过在主机注册服务，您可以在应用各处通过构造函数注入或服务定位器模式（即直接获取）来便捷地使用这些服务。
 
-ClassIsland 的[大部分公开 API 服务](https://api.docs.classisland.tech/api/ClassIsland.Core.Abstractions.Services.html)是和其对应的抽象接口成对注册到主机上的，这样您可以直接通过接口获取和调用对应的服务，无需关心其内部实现。且插件也可以以与应用内类似的方式获取和注册服务，既提升了插件代码和应用代码的一致性，又减轻了开发者为各个接口架桥的负担。
+ClassFabric 的[大部分公开 API 服务](https://api.docs.classisland.tech/api/ClassIsland.Core.Abstractions.Services.html)是和其对应的抽象接口成对注册到主机上的，这样您可以直接通过接口获取和调用对应的服务，无需关心其内部实现。且插件也可以以与应用内类似的方式获取和注册服务，既提升了插件代码和应用代码的一致性，又减轻了开发者为各个接口架桥的负担。
 
-接下来将介绍 ClassIsland 中依赖注入的基础用法。要了解关于依赖注入的更多内容，请参阅[.NET 依赖项注入](https://learn.microsoft.com/zh-cn/dotnet/core/extensions/dependency-injection)。这篇文档会更详细地介绍 .NET 中依赖注入的相关信息。
+接下来将介绍 ClassFabric 中依赖注入的基础用法。要了解关于依赖注入的更多内容，请参阅[.NET 依赖项注入](https://learn.microsoft.com/zh-cn/dotnet/core/extensions/dependency-injection)。这篇文档会更详细地介绍 .NET 中依赖注入的相关信息。
 
 ## 获取服务
 
-在 ClassIsland 中，您可以使用服务定位器和构造函数注入两种方法通过服务类型或服务的抽象类型获取服务。如果您要在一个注册到主机的服务的初始化过程中自动获取所需的服务，建议使用构造函数注入法。
+在 ClassFabric 中，您可以使用服务定位器和构造函数注入两种方法通过服务类型或服务的抽象类型获取服务。如果您要在一个注册到主机的服务的初始化过程中自动获取所需的服务，建议使用构造函数注入法。
 
 ### 服务定位器法
 
@@ -66,7 +66,7 @@ public class Foo {
 
 - **单例（Singleton）** ：服务自创建后，每次获取的都是同样的服务实例，将在整个应用生命周期中存活。适用于在应用生命周期内保持状态共享或无状态的服务，如课程服务、档案服务等。
 - **临时（Transient）** ：每次获取服务时都将获取其的新实例。适用于如视图（View）、视图模型（ViewModel）等单次使用的服务。
-- **范围内（Scoped）**：可在作用域内获取，在单个作用域内生效，离开作用域后释放的服务。ClassIsland 在应用内目前没有使用作用域，暂不做进一步介绍。
+- **范围内（Scoped）**：可在作用域内获取，在单个作用域内生效，离开作用域后释放的服务。ClassFabric 在应用内目前没有使用作用域，暂不做进一步介绍。
 
 您可以使用 ServiceCollectionServiceExtensions.AddXXX（XXX 是生命周期）方法将您的服务注册到主机上。应用内和插件中注册服务的方法有所差异，以下是具体介绍：
 

@@ -1,8 +1,8 @@
 # 客户端识别
 
-您可以为每个 ClassIsland 实例自定义一个 id，来标识每个实例。您可以将自定义 id 设置为班级名、教室编号等易于识别的名称。
+您可以为每个 ClassFabric 实例自定义一个 id，来标识每个实例。您可以将自定义 id 设置为班级名、教室编号等易于识别的名称。
 
-除了自定义的 id 外，ClassIsland 还会生成一段唯一客户端 id（CUID），来标识每个实例。
+除了自定义的 id 外，ClassFabric 还会生成一段唯一客户端 id（CUID），来标识每个实例。
 
 这些信息可以在访问集控配置数据时，加入到 url 中。详细请见[url 模板](configure.md#url-template)。
 
@@ -10,9 +10,9 @@
 
 ## url 模板
 
-在调用集控清单中的 url 时，ClassIsland 可以根据客户端的信息，将对应信息填入 url 模板中，实现为每个 ClassIsland 实例分配特定的对象。
+在调用集控清单中的 url 时，ClassFabric 可以根据客户端的信息，将对应信息填入 url 模板中，实现为每个 ClassFabric 实例分配特定的对象。
 
-ClassIsland 支持以下模板：
+ClassFabric 支持以下模板：
 
 | 模板 | 说明 |
 | -- | -- |

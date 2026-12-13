@@ -27,7 +27,7 @@ actions:
 
 欢迎来到 ClassFabric 的文档。
 
-ClassFabric 是 [ClassIsland](https://github.com/HelloWRC/ClassIsland) 的个人修改版，是一款适用于班级多媒体屏幕的课表信息显示工具。ClassFabric 持续同步上游的最新功能，并加入多语言、更多天气源等改进。您已有的 ClassIsland 课表、自动化、插件和主题可以直接沿用。
+ClassFabric 是 [ClassIsland](https://github.com/HelloWRC/ClassIsland) 的个人修改版，是一款适用于班级多媒体屏幕的课表信息显示工具。ClassFabric 持续同步上游的最新功能，并加入多语言、更多天气源等改进。您已有的 ClassFabric 课表、自动化、插件和主题可以直接沿用。
 
 ## 开始使用
 

@@ -8,13 +8,13 @@ tag:
 
 # 插件
 
-::: info ClassIsland 欢迎您参与完善本条目☆Kira~
+::: info ClassFabric 欢迎您参与完善本条目☆Kira~
 
-欢迎正在阅读这个条目的您协助编辑本条目。编辑前请阅读[条目编辑规范](../community/contributing.html)，并查找相关资料。ClassIsland 祝您在本文档度过愉快的时光。
+欢迎正在阅读这个条目的您协助编辑本条目。编辑前请阅读[条目编辑规范](../community/contributing.html)，并查找相关资料。ClassFabric 祝您在本文档度过愉快的时光。
 
 :::
 
-ClassIsland 提供了插件功能，您可以在设置—[插件](classisland://app/settings/classisland.plugins/)的“插件市场”页面中寻找插件安装使用。
+ClassFabric 提供了插件功能，您可以在设置—[插件](classisland://app/settings/classisland.plugins/)的“插件市场”页面中寻找插件安装使用。
 
 ::: warning 第三方服务
 
@@ -22,7 +22,7 @@ ClassIsland 提供了插件功能，您可以在设置—[插件](classisland://
 
 虽然插件市场中的插件已经进行了一轮审核，但是这依旧无法完全避免插件存在问题。一些存在严重问题的插件可能造成程序部分或全部功能无法正常使用，甚至可能影响你的信息安全、电脑安全，请谨慎使用插件功能。
 
-ClassIsland 开发团队不对使用插件及其功能造成的问题负责。
+ClassFabric 开发团队不对使用插件及其功能造成的问题负责。
 
 :::
 
@@ -36,7 +36,7 @@ ClassIsland 1.x 和 2.x 版本使用了完全不同的框架。分别适用于�
 
 ## 插件市场
 
-插件市场中展示了由 ClassIsland 社区开发者提供的插件，您可以在其中寻找并安装插件以扩展应用的功能。
+插件市场中展示了由 ClassFabric 社区开发者提供的插件，您可以在其中寻找并安装插件以扩展应用的功能。
 
 ![插件市场](image/plugin/插件市场.png)
 

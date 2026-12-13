@@ -6,18 +6,18 @@
 
 ## 在开始之前
 
-我们需要在本地安装一个 ClassIsland 实例并编写好您的档案。您可以参考[这篇文档](/app/profile/)编写档案。
+我们需要在本地安装一个 ClassFabric 实例并编写好您的档案。您可以参考[这篇文档](/app/profile/)编写档案。
 
 **👉️按照指示[下载并安装 ClassIsland 本体](https://github.com/HelloWRC/ClassIsland?tab=readme-ov-file#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)。**
 
 **👉️按照指示[编写档案](/app/profile/)。**
 
-**👉️获取编写好的 ClassIsland 档案。**
+**👉️获取编写好的 ClassFabric 档案。**
 
 **👉️确保您已经安装了文本编辑器，如 Visual Studio Code，用于编辑 JSON 文件,本教程以 `Visual Studio Code` 为例。**
 
-ClassIsland 档案存放在 ClassIsland 目录下的 `Profiles` 文件夹中。
-ClassIsland 默认档案名称为 `Default.json`,您也可以使用您自定义的档案名称。
+ClassFabric 档案存放在 ClassFabric 目录下的 `Profiles` 文件夹中。
+ClassFabric 默认档案名称为 `Default.json`,您也可以使用您自定义的档案名称。
 
 ## 拆分档案
 

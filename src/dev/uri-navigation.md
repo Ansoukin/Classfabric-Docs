@@ -4,11 +4,11 @@
 本文章主要讲述开发人员如何注册自定义的 Uri 导航。如果您想了解应用内置的 Uri 导航路径，请参阅[Uri 导航](../app/uri-navigation.md)。
 :::
 
-ClassIsland 支持通过 Uri 进行应用内导航，同时也支持注册系统 Url 协议，从应用外部打开特定的 Uri。
+ClassFabric 支持通过 Uri 进行应用内导航，同时也支持注册系统 Url 协议，从应用外部打开特定的 Uri。
 
 本文将介绍如何通过 `UriNavigationService` 来注册您自定义的 Uri 和导航事件处理方法来处理导航，以及如何在 UI 上通过命令和直接调用导航服务进行导航。
 
-ClassIsland 的 Uri 导航协议是 `classisland://`。
+ClassFabric 的 Uri 导航协议是 `classisland://`。
 
 ## 注册导航
 
@@ -34,12 +34,12 @@ UriNavigationService.HandlePluginsNavigation(
 使用 `HandlePluginsNavigation` 方法注册的 Uri 的主机是 `plugins`，也就是专门为插件预留的导航主机。如果要注册到 `app` 或其他主机下，请使用 `HandleAppNavigation` 方法。
 
 ::: note
-`HandleAppNavigation`等方法具有 `internal` 保护，只有从 ClassIsland 内部才能注册到 `app` 和自定义主机下。插件中只能使用 `HandlePluginsNavigation` 方法注册到 `plugins` 主机下。
+`HandleAppNavigation`等方法具有 `internal` 保护，只有从 ClassFabric 内部才能注册到 `app` 和自定义主机下。插件中只能使用 `HandlePluginsNavigation` 方法注册到 `plugins` 主机下。
 :::
 
 ## 导航
 
-在导航到某个 Uri 时，ClassIsland 会首先尝试导航到指定的路径下。如果这个路径下没有注册处理方法，会逐步向上级导航，直到根目录。
+在导航到某个 Uri 时，ClassFabric 会首先尝试导航到指定的路径下。如果这个路径下没有注册处理方法，会逐步向上级导航，直到根目录。
 
 ``` mermaid
 flowchart LR
@@ -69,7 +69,7 @@ flowchart LR
 
 ### 通过代码导航
 
-调用 `IUriNavigationService.Navigate` 方法可以导航到指定的 Uri。如果要导航的 Uri 协议不是 `classisland://`，ClassIsland 会自动调用系统中最合适的应用处理这个 Uri。
+调用 `IUriNavigationService.Navigate` 方法可以导航到指定的 Uri。如果要导航的 Uri 协议不是 `classisland://`，ClassFabric 会自动调用系统中最合适的应用处理这个 Uri。
 
 ```cs
 // 打开导航测试窗口
@@ -81,6 +81,6 @@ UriNavigationService.Navigate(new Uri("https://classisland.tech"));
 
 ### 从外部调用
 
-如果 ClassIsland 在系统上注册了 `classisland://` 链接的打开方式，那么在浏览器等地方打开这种协议的链接时，ClassIsland 可以在应用中导航到对应的 Uri 处理程序上。
+如果 ClassFabric 在系统上注册了 `classisland://` 链接的打开方式，那么在浏览器等地方打开这种协议的链接时，ClassFabric 可以在应用中导航到对应的 Uri 处理程序上。
 
 例如：[classisland://app/test](classisland://app/test)

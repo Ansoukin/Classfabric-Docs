@@ -1,6 +1,6 @@
 # UI 概述
 
-本部分的文章将介绍 ClassIsland 中 UI 相关的内容。
+本部分的文章将介绍 ClassFabric 中 UI 相关的内容。
 
 ## 目录
 

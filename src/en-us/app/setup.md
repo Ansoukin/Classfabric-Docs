@@ -1,6 +1,6 @@
 # Installation and Getting Started
 
-This article will introduce how to install and start using ClassIsland.
+This article will introduce how to install and start using ClassFabric.
 
 ## Check System Requirements
 
@@ -10,10 +10,10 @@ First, ensure your device meets the following recommended requirements:
 - Installed [.NET 8.0 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.1-windows-x64-installer)
 - 4GB or more RAM
 
-::: details Installing ClassIsland on Windows 7
+::: details Installing ClassFabric on Windows 7
 
 > [!caution]
-> **Using ClassIsland on Windows 7 is not recommended.** If you insist on using ClassIsland on Windows 7, **be sure to follow the steps below** to complete the environment setup, otherwise, you may encounter **serious memory leak issues**. (ClassIsland#91)
+> **Using ClassFabric on Windows 7 is not recommended.** If you insist on using ClassFabric on Windows 7, **be sure to follow the steps below** to complete the environment setup, otherwise, you may encounter **serious memory leak issues**. (ClassFabric#91)
 
 Additionally, **Microsoft support for Windows 7 ended on 2020/1/14** [^1]. If you encounter system-related issues on Windows 7, **the developers may not address them.** Some features may also be unavailable on systems below Windows 10. If you accept these limitations, please continue reading.
 
@@ -72,12 +72,12 @@ Thanks to the above contributors for providing the mirrors.
 
 ::: info Advanced
 
-If you want to experience the latest features, you can download the latest builds from [GitHub Actions](https://github.com/ClassIsland/ClassIsland/actions/workflows/build_release.yml). If you want to build ClassIsland yourself, please refer to the [development documentation](../dev/get-started/development.md).
+If you want to experience the latest features, you can download the latest builds from [GitHub Actions](https://github.com/ClassIsland/ClassIsland/actions/workflows/build_release.yml). If you want to build ClassFabric yourself, please refer to the [development documentation](../dev/get-started/development.md).
 :::
 
 ### Full Version vs Trimmed Version
 
-If you download from GitHub, you can choose to download the full version or the trimmed version of ClassIsland. The build named [`ClassIsland.zip`](command:_github.copilot.openSymbolFromReferences?%5B%22ClassIsland.zip%22%2C%5B%7B%22uri%22%3A%7B%22%24mid%22%3A1%2C%22fsPath%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22external%22%3A%22file%3A%2F%2F%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22path%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22scheme%22%3A%22file%22%7D%2C%22pos%22%3A%7B%22line%22%3A2%2C%22character%22%3A15%7D%7D%5D%5D "Go to definition") is the full version; the build named [`ClassIsland_AssetsTrimmed.zip`](command:_github.copilot.openSymbolFromReferences?%5B%22ClassIsland_AssetsTrimmed.zip%22%2C%5B%7B%22uri%22%3A%7B%22%24mid%22%3A1%2C%22fsPath%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22external%22%3A%22file%3A%2F%2F%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22path%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22scheme%22%3A%22file%22%7D%2C%22pos%22%3A%7B%22line%22%3A81%2C%22character%22%3A79%7D%7D%5D%5D "Go to definition") is the trimmed version of ClassIsland, which removes unnecessary resource files (fonts, documents, etc.) to reduce the application size while keeping the functionality unchanged.
+If you download from GitHub, you can choose to download the full version or the trimmed version of ClassFabric. The build named [`ClassIsland.zip`](command:_github.copilot.openSymbolFromReferences?%5B%22ClassIsland.zip%22%2C%5B%7B%22uri%22%3A%7B%22%24mid%22%3A1%2C%22fsPath%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22external%22%3A%22file%3A%2F%2F%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22path%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22scheme%22%3A%22file%22%7D%2C%22pos%22%3A%7B%22line%22%3A2%2C%22character%22%3A15%7D%7D%5D%5D "Go to definition") is the full version; the build named [`ClassIsland_AssetsTrimmed.zip`](command:_github.copilot.openSymbolFromReferences?%5B%22ClassIsland_AssetsTrimmed.zip%22%2C%5B%7B%22uri%22%3A%7B%22%24mid%22%3A1%2C%22fsPath%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22external%22%3A%22file%3A%2F%2F%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22path%22%3A%22%2FUsers%2Fquyilin%2FProjects%2Fclassisland-docs-next%2Fsrc%2Fen-us%2Fapp%2Fsetup.md%22%2C%22scheme%22%3A%22file%22%7D%2C%22pos%22%3A%7B%22line%22%3A81%2C%22character%22%3A79%7D%7D%5D%5D "Go to definition") is the trimmed version of ClassFabric, which removes unnecessary resource files (fonts, documents, etc.) to reduce the application size while keeping the functionality unchanged.
 
 ::: note
 The AppCenter download channel only provides the full version.

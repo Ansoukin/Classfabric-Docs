@@ -1,6 +1,6 @@
 # 如何获取调试信息
 
-当您在使用 ClassIsland 的过程中遇到问题时，您可以[向开发者反馈](https://github.com/ClassIsland/ClassIsland/issues)，或者在[Discussions](https://github.com/ClassIsland/ClassIsland/discussions)和[QQ 群](https://qm.qq.com/q/7BWNv3FcjK)向其它用户和开发者求助。在这时，您可能会被要求提供日志、崩溃报告或运行环境等信息。本文档主要讲述如何获取这些信息，以便诊断问题。
+当您在使用 ClassFabric 的过程中遇到问题时，您可以[向开发者反馈](https://github.com/ClassIsland/ClassIsland/issues)，或者在[Discussions](https://github.com/ClassIsland/ClassIsland/discussions)和[QQ 群](https://qm.qq.com/q/7BWNv3FcjK)向其它用户和开发者求助。在这时，您可能会被要求提供日志、崩溃报告或运行环境等信息。本文档主要讲述如何获取这些信息，以便诊断问题。
 
 ::: warning 在此之前……
 您应当先在[应用帮助](../README.md)和[常见问题（FAQ）](faq.md)等文档查找您遇到的问题。在向别人寻求帮助或向开发者反馈前，不妨先看看这些文档，尝试自己解决问题。
@@ -52,7 +52,7 @@
     ![1722676611278](../image/reporting-issue/1722676611278.png)
 4. 在【事件来源】条件中选择“.NET Runtime”，然后点击【确定】关闭筛选窗口。
     ![1722676738332](../image/reporting-issue/1722676738332.png)
-5. 此时视图中仅显示来自 .NET 运行时的日志信息。您可以在这些日志中查找 ClassIsland 相关的日志。
+5. 此时视图中仅显示来自 .NET 运行时的日志信息。您可以在这些日志中查找 ClassFabric 相关的日志。
     ![1722676851711](../image/reporting-issue/1722676851711.png)
 
 ## 导出诊断数据

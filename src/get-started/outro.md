@@ -8,7 +8,7 @@ category:
 
 <img src="./image/outro/光辉矢愿_回眸.png" height="81" alt="光辉矢愿_回眸"/>
 
-🎉 恭喜！学到这里，您已经初步掌握了 ClassIsland 的使用方法。
+🎉 恭喜！学到这里，您已经初步掌握了 ClassFabric 的使用方法。
 
 > “如果记忆中的风景模糊了，就伸手去触碰它吧。”
 

@@ -31,7 +31,7 @@ This document is currently not maintained. If you need reference, please refer t
 :::
 Welcome to the ClassFabric documentation.
 
-ClassFabric is a personal fork of [ClassIsland](https://github.com/HelloWRC/ClassIsland), a schedule information display tool for classroom multimedia screens. It keeps following the latest upstream features and adds improvements such as multi-language support. Your existing ClassIsland schedules, automations, plugins and themes carry over.
+ClassFabric is a personal fork of [ClassIsland](https://github.com/HelloWRC/ClassIsland), a schedule information display tool for classroom multimedia screens. It keeps following the latest upstream features and adds improvements such as multi-language support. Your existing ClassFabric schedules, automations, plugins and themes carry over.
 
 ## Getting Started
 

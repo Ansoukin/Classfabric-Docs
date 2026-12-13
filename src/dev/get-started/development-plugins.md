@@ -1,4 +1,4 @@
-# 配置 ClassIsland **插件**开发环境
+# 配置 ClassFabric **插件**开发环境
 
 ## 开发环境
 
@@ -13,9 +13,9 @@
 - [Git](https://git-scm.com/)
 - [Powershell Core](https://github.com/PowerShell/PowerShell)
 
-## 克隆并构建 ClassIsland
+## 克隆并构建 ClassFabric
 
-开发插件的过程中需要使用 ClassIsland 源码以构建 ClassIsland 本体的可执行文件，以用于运行和调试插件。
+开发插件的过程中需要使用 ClassFabric 源码以构建 ClassFabric 本体的可执行文件，以用于运行和调试插件。
 
 ::: note 为什么不使用 Releases 中发布的可执行文件
 Release 版本的构建无法使用热重载（包括 XAML 热重载）功能，调试起来很麻烦。
@@ -44,19 +44,19 @@ gh repo clone ClassIsland/ClassIsland
 
 :::
 
-克隆完成后，运行以下命令进入 ClassIsland 源代码目录。
+克隆完成后，运行以下命令进入 ClassFabric 源代码目录。
 
 ``` shell
 cd ClassIsland
 ```
 
-仓库中包含了子模块。要正常编译 ClassIsland，还需要在克隆后和每次更新代码后运行以下命令初始化子模块：
+仓库中包含了子模块。要正常编译 ClassFabric，还需要在克隆后和每次更新代码后运行以下命令初始化子模块：
 
 ``` shell
 git submodule update --init --recursive
 ```
 
-克隆仓库后，默认处于 master 分支上，对应 ClassIsland 的稳定版本。建议在稳定版本的基础上开发插件，以获得较好的兼容性。如果您想签出到特定版本上，请使用对应版本的标签名（如 `1.5.0.2`）。
+克隆仓库后，默认处于 master 分支上，对应 ClassFabric 的稳定版本。建议在稳定版本的基础上开发插件，以获得较好的兼容性。如果您想签出到特定版本上，请使用对应版本的标签名（如 `1.5.0.2`）。
 
 ``` shell
 # 如果要签出到某个版本上，请使用标签名：
@@ -75,11 +75,11 @@ git checkout 1.5.0.2
 > [!warning]
 > 运行此脚本后，请重启 Visual Studio 等开发工具，以更新相关环境变量。
 
-这个脚本会自动清理上次的构建，进行构建并设置相关的环境变量。这样就获得了 ClassIsland 的 Debug 构建。构建默认输出在 `（项目文件夹\ClassIsland.Desktop\bin\Debug\net8.0-windows）`下。
+这个脚本会自动清理上次的构建，进行构建并设置相关的环境变量。这样就获得了 ClassFabric 的 Debug 构建。构建默认输出在 `（项目文件夹\ClassIsland.Desktop\bin\Debug\net8.0-windows）`下。
 
 ## 更新
 
-如果 ClassIsland 发布了新版本，或您更新了插件 SDK，在这种情况下需要更新 ClassIsland 仓库。要更新仓库，请先拉取，然后重新进行构建。
+如果 ClassFabric 发布了新版本，或您更新了插件 SDK，在这种情况下需要更新 ClassFabric 仓库。要更新仓库，请先拉取，然后重新进行构建。
 
 ``` shell
 git pull

@@ -6,9 +6,9 @@ category:
   - User Guide
 ---
 
-This is the ClassIsland help documentation. For information on how to use the application and common issues, please refer to this document.
+This is the ClassFabric help documentation. For information on how to use the application and common issues, please refer to this document.
 
-## Installing ClassIsland
+## Installing ClassFabric
 
 Please refer to [Installation and Getting Started](setup.md).
 
@@ -30,7 +30,7 @@ If you are interested in some advanced features of this software, you can also r
 
 ## Troubleshooting
 
-If you encounter problems while using ClassIsland, you can refer to the following documents to troubleshoot.
+If you encounter problems while using ClassFabric, you can refer to the following documents to troubleshoot.
 
 - [FAQ](./faq/faq.md): Issues that users can usually resolve on their own.
 - [How to Get Debug Information](faq/reporting-issue.md): Methods for collecting logs and other debug information when reporting issues.

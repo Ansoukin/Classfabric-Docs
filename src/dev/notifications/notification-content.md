@@ -2,7 +2,7 @@
 
 本文主要讲述了如何更深入地自定义提醒内容。阅读本章节前请先阅读章节[提醒](./index.md)，以建立对提醒系统的基本了解。
 
-提醒内容 [`NotificationContent`](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html) 对应了提醒对应部分（比如遮罩、正文等）的内容信息，指定了这部分显示的内容、显示时长和朗读内容等信息。同时 ClassIsland 也内置了一些[提醒内容模板](#提醒内容模板)，便于快速显示较为简单的提醒内容。
+提醒内容 [`NotificationContent`](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html) 对应了提醒对应部分（比如遮罩、正文等）的内容信息，指定了这部分显示的内容、显示时长和朗读内容等信息。同时 ClassFabric 也内置了一些[提醒内容模板](#提醒内容模板)，便于快速显示较为简单的提醒内容。
 
 提醒内容具有以下属性：
 
@@ -58,7 +58,7 @@ ShowNotification(new NotificationRequest() {
 
 ## 提醒内容模板
 
-ClassIsland 内置了以下提醒内容模板，可以在显示提醒时通过对应的方法调用。这些提醒内容模板可以通过[`NotificationContent` 类]中对应的静态方法调用，具体的参数信息可以通过点击 _调用方法_ 列的链接查看。
+ClassFabric 内置了以下提醒内容模板，可以在显示提醒时通过对应的方法调用。这些提醒内容模板可以通过[`NotificationContent` 类]中对应的静态方法调用，具体的参数信息可以通过点击 _调用方法_ 列的链接查看。
 
 | 名称 | 类别 | 调用方法 | 截图 |
 | --- | --- | --- | --- |

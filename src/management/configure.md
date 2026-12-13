@@ -1,6 +1,6 @@
 # 集控配置文件
 
-ClassIsland 集控配置文件的参考文档。
+ClassFabric 集控配置文件的参考文档。
 
 ## 目录
 
@@ -16,8 +16,8 @@ ClassIsland 集控配置文件的参考文档。
 | -- | -- |
 | [集控配置](#mgmt-configure) | 客户端集控配置，存储了集控服务器/集控清单 url 的相关信息。 |
 | [集控清单](#mgmt-manifest) | 包含了要拉取的集控相关文件的信息和组织的相关信息。 |
-| [策略文件](#mgmt-policy) | 控制 ClassIsland 行为的各个策略。 |
-| 应用设置 | ClassIsland 的设置。 |
+| [策略文件](#mgmt-policy) | 控制 ClassFabric 行为的各个策略。 |
+| 应用设置 | ClassFabric 的设置。 |
 | [课表、时间表与科目文件](#mgmt-profile) | 存储课表、时间表与科目信息的文件。 |
 
 <a id="ReVersionString"></a>
@@ -76,7 +76,7 @@ ClassIsland 集控配置文件的参考文档。
 
 包含了要拉取的集控相关文件的信息和组织的相关信息。
 
-如果您正在手动修改此文件，请务必在修改了`ReVersionString`类型的属性后更新该属性的版本序号，否则 ClassIsland 实例可能不会更新相关信息。
+如果您正在手动修改此文件，请务必在修改了`ReVersionString`类型的属性后更新该属性的版本序号，否则 ClassFabric 实例可能不会更新相关信息。
 
 ### 属性
 
@@ -125,7 +125,7 @@ ClassIsland 集控配置文件的参考文档。
 
 ## 策略文件
 
-控制 ClassIsland 行为的各个策略，详见[策略文件](policy.md)。
+控制 ClassFabric 行为的各个策略，详见[策略文件](policy.md)。
 
 <a id="mgmt-profile"></a>
 

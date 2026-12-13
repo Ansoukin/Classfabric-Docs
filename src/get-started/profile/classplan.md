@@ -7,7 +7,7 @@ category:
 
 # 档案编辑
 
-本教程将指导您配置 ClassIsland 的课程表和时间表。
+本教程将指导您配置 ClassFabric 的课程表和时间表。
 
 
 ## 打开档案编辑器

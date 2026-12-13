@@ -1,6 +1,6 @@
 # 插件基础知识
 
-这里是在 [ClassIsland 开发基础](../basics/README.md)的基础上，开发插件时还需要注意的事项。
+这里是在 [ClassFabric 开发基础](../basics/README.md)的基础上，开发插件时还需要注意的事项。
 
 ## 程序集隔离
 
@@ -43,7 +43,7 @@ public class Plugin : PluginBase
 
 ## 访问 Application 对象
 
-ClassIsland 的应用程序类（App）基于封装后的 `Avalonia.Application` 类 `ClassIsland.Core.AppBase`。AppBase 类在源 Application 的基础上，向插件暴露了一些[生命周期事件](../events.md#应用生命周期事件)和控制生命周期状态的方法。
+ClassFabric 的应用程序类（App）基于封装后的 `Avalonia.Application` 类 `ClassIsland.Core.AppBase`。AppBase 类在源 Application 的基础上，向插件暴露了一些[生命周期事件](../events.md#应用生命周期事件)和控制生命周期状态的方法。
 
 您可以通过 `ClassIsland.Core.AppBase` 的 `Current` 属性获取当前 Application 实例。
 
@@ -55,7 +55,7 @@ var app = AppBase.Current;
 app.AppStarted += (o, args) => Console.WriteLine("App started!");
 ```
 
-您可以通过 `AppBase.Stop` 和 `AppBase.Restart` 方法停止或重启应用。下面的代码演示了如何重启 ClassIsland。
+您可以通过 `AppBase.Stop` 和 `AppBase.Restart` 方法停止或重启应用。下面的代码演示了如何重启 ClassFabric。
 
 ``` csharp
 var app = AppBase.Current;
@@ -65,7 +65,7 @@ app.Restart();
 
 ## 保存插件配置
 
-ClassIsland 为每个插件创建了单独的配置目录，您可以将插件的各种配置文件和数据库等信息保存到插件的配置目录下。您可以通过访问[插件入口类](./plugin-base.md)的`PluginConfigFolder`属性来获取插件配置目录的绝对路径。
+ClassFabric 为每个插件创建了单独的配置目录，您可以将插件的各种配置文件和数据库等信息保存到插件的配置目录下。您可以通过访问[插件入口类](./plugin-base.md)的`PluginConfigFolder`属性来获取插件配置目录的绝对路径。
 
 您可以使用`ClassIsland.Shared.Helpers.ConfigureFileHelper`类中封装的方法便捷地读取和保存 JSON 格式的配置文件。例如：
 

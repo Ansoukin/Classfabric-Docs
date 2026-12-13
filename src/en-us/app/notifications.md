@@ -30,7 +30,7 @@
 
 ## 强调提醒
 
-在发出提醒时，ClassIsland 会全屏播放提醒特效，并且可以播放提示音效，增强提醒效果，置顶 ClassIsland 主界面。提醒音效默认禁用，您可以自定义要播放的提示音效。您还可以给每个提醒来源单独设置音效。
+在发出提醒时，ClassFabric 会全屏播放提醒特效，并且可以播放提示音效，增强提醒效果，置顶 ClassFabric 主界面。提醒音效默认禁用，您可以自定义要播放的提示音效。您还可以给每个提醒来源单独设置音效。
 
 您可以在[【设置】->【提醒】->【高级设置】](classisland://app/settings/notification)调整相关设置。
 
@@ -40,4 +40,4 @@
 
 ## 朗读提醒内容
 
-在发出提醒时，ClassIsland 可以大声读出提醒的内容。此功能默认禁用，您可以前往[【设置】->【提醒】->【高级设置】](classisland://app/settings/notification)调整相关设置。
+在发出提醒时，ClassFabric 可以大声读出提醒的内容。此功能默认禁用，您可以前往[【设置】->【提醒】->【高级设置】](classisland://app/settings/notification)调整相关设置。

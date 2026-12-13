@@ -1,6 +1,6 @@
 # 插件入口类
 
-ClassIsland 的插件需要定义一个插件入口类，插件入口类需要继承`PluginBase`抽象类，并添加`PluginEntrance`属性。下面是一个插件入口的示例：
+ClassFabric 的插件需要定义一个插件入口类，插件入口类需要继承`PluginBase`抽象类，并添加`PluginEntrance`属性。下面是一个插件入口的示例：
 
 ```csharp title="Plugin.cs"
 using ClassIsland.Core.Abstractions;

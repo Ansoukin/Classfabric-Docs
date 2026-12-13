@@ -6,9 +6,9 @@ category:
   - 使用指南
 ---
 
-这里是 ClassIsland 帮助文档，关于应用本体的使用方法和常见问题，请参阅本文档。
+这里是 ClassFabric 帮助文档，关于应用本体的使用方法和常见问题，请参阅本文档。
 
-## 安装 ClassIsland
+## 安装 ClassFabric
 
 请参阅[安装与开始](setup.md)。
 
@@ -35,9 +35,9 @@ category:
 
 ## 错误排除
 
-如果您在使用 ClassIsland 的过程中遇到问题，可以参考以下文档排除问题。
+如果您在使用 ClassFabric 的过程中遇到问题，可以参考以下文档排除问题。
 
-- [错误排除](./faq/README.md)：在使用 ClassIsland 的过程中遇到的问题时怎么办。
+- [错误排除](./faq/README.md)：在使用 ClassFabric 的过程中遇到的问题时怎么办。
 - [常见问题](./faq/faq.md)：用户通常能自行解决的问题。
 - [如何获取调试信息](faq/reporting-issue.md)：反馈问题时收集日志等调试信息的方法。
 

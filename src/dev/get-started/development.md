@@ -1,4 +1,4 @@
-# 配置 ClassIsland **本体**开发环境
+# 配置 ClassFabric **本体**开发环境
 
 ## 开发环境
 
@@ -52,7 +52,7 @@ gh repo clone ClassIsland/ClassIsland
 仓库名仅供参考，具体的仓库名请以您的 Fork 为准。
 :::
 
-仓库中包含了子模块。要正常编译 ClassIsland，还需要在克隆后和每次更新代码后在仓库根目录运行以下命令初始化子模块：
+仓库中包含了子模块。要正常编译 ClassFabric，还需要在克隆后和每次更新代码后在仓库根目录运行以下命令初始化子模块：
 
 ``` shell
 git submodule update --init --recursive
@@ -71,7 +71,7 @@ git submodule update --init --recursive
 ./tools/plugin/build.ps1
 ```
 
-以上操作只用进行一次。在执行完上述操作后，可以按照下述步骤在 Visual Studio 里正常编译和运行 ClassIsland 了。
+以上操作只用进行一次。在执行完上述操作后，可以按照下述步骤在 Visual Studio 里正常编译和运行 ClassFabric 了。
 
 1. 在 Visual Studio 中打开解决方案 `ClassIsland.sln`
 2. 将项目 `ClassIsland` 设置为启动项目
@@ -88,7 +88,7 @@ git submodule update --init --recursive
 
 脚本配置安装所需的环境。
 
-安装环境配置完成后，可以在 Visual Studio Code 或 JetBrains Rider 中正常编译和运行 ClassIsland。
+安装环境配置完成后，可以在 Visual Studio Code 或 JetBrains Rider 中正常编译和运行 ClassFabric。
 
 1. 在 Visual Studio Code 或 JetBrains Rider 中打开解决方案 `ClassIsland.Filter.MacOs.slnf`
 

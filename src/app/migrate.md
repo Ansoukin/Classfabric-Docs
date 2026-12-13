@@ -10,7 +10,7 @@ tag:
 
 # 迁移课表
 
-ClassIsland 软件内提供有导入入口，可以从 CSES（仅课表）、ClassIsland 1.x、Class Widgets 1.2快捷导入课程表数据。
+ClassFabric 软件内提供有导入入口，可以从 CSES（仅课表）、ClassIsland 1.x、Class Widgets 1.2快捷导入课程表数据。
 
 CSES:全名The Course Schedule Exchange Schema，一种通用的课程表交换格式，用于在不同软件之间交换课程表。
 

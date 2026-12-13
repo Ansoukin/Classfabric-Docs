@@ -7,14 +7,14 @@ category:
 
 # 下载与安装
 
-本教程将指引您如何下载与安装 ClassIsland。
+本教程将指引您如何下载与安装 ClassFabric。
 
 ## 检查系统配置
 
 > [!important]
-> 在您要在要运行 ClassIsland 的设备上安装 ClassIsland 前，都应该按照这部分的指引检查系统配置是否符合应用的需求。
+> 在您要在要运行 ClassFabric 的设备上安装 ClassFabric 前，都应该按照这部分的指引检查系统配置是否符合应用的需求。
 
-要运行 ClassIsland，您的系统必须满足以下任意一条要求：
+要运行 ClassFabric，您的系统必须满足以下任意一条要求：
 
 - **Windows:** Windows 10 及以上版本的系统，x86_64 或 arm64 架构
 - **macOS:** macOS Big Sur 11 或更高版本，Intel 或 Apple Silicon
@@ -40,9 +40,9 @@ control /name Microsoft.System
 
 ![设置/系统信息 11](image/setup/image-1.png)
 
-**👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
+**👉 检查显示的系统要求是否符合 ClassFabric 运行所需的要求。**
 
-如果其中的“系统版本”所显示的系统版本大于或等于 Windows 10，那么您可以在此设备上运行 ClassIsland。
+如果其中的“系统版本”所显示的系统版本大于或等于 Windows 10，那么您可以在此设备上运行 ClassFabric。
 
 在“系统类型”中显示的是当前设备的架构和安装的系统类型。 **“64 位操作系统”即代表您的操作系统是 x64 架构，“适用于 ARM 的 64 位操作系统”即代表您的操作系统是 arm64 架构。**
 
@@ -58,35 +58,13 @@ control /name Microsoft.System
 
 ![关于本机](image/setup/image-13.png)
 
-**👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
+**👉 检查显示的系统要求是否符合 ClassFabric 运行所需的要求。**
 
-如果“macOS”一栏的系统版本大于或等于 11.0，那么您可以在此设备上运行 ClassIsland。
+如果“macOS”一栏的系统版本大于或等于 11.0，那么您可以在此设备上运行 ClassFabric。
 
 如果“芯片”一栏显示的是以“Apple”开头的芯片（如图中的“Apple M4”），那么您的设备芯片就属于“Apple Silicon”芯片类型。如果“芯片”一栏中有“Intel”字样，则说明您的设备芯片属于“Intel”芯片类型。
 
 **👉 记住此处显示的芯片类型和系统类型。**
-
-@tab 统信 UOS#uos
-
-**👉 打开启动器，然后点击齿轮图标打开【控制中心】。**
-
-![打开启动器](image/setup/image-2.png)
-
-![打开控制中心](image/setup/image-3.png)
-
-**👉 点击【系统信息】，打开系统信息页面。**
-
-![打开系统信息](image/setup/image-4.png)
-
-此时我们应该打开如图所示的页面，我们要重点关注划红圈的部分：
-
-![系统信息](image/setup/image-5.png)
-
-**👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
-
-目前 ClassIsland 只支持 x86_64 架构和 arm64 架构，因此只有在“类型”一栏显示的架构为“64 位”或“ARM64”时，ClassIsland 才能在这个设备上运行。
-
-**👉 记住此处显示的设备架构和系统类型。**
 
 @tab 银河麒麟#kylin
 
@@ -106,9 +84,9 @@ echo "GLIBC: $(ldd --version | awk 'NR==1{print $NF}') | Arch: $(uname -m) | Deb
 GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 ```
 
-**👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
+**👉 检查显示的系统要求是否符合 ClassFabric 运行所需的要求。**
 
-系统应满足以下要求才能运行 ClassIsland：
+系统应满足以下要求才能运行 ClassFabric：
 
 - “GLIBC”部分为系统的 glibc 版本，应该大于或等于 2.28
 - “Arch”为 CPU 架构，应该为 x86_64 或 aarch64（即 ARM64）
@@ -130,9 +108,9 @@ echo "GLIBC: $(ldd --version | awk 'NR==1{print $NF}') | Arch: $(uname -m) | Deb
 GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 ```
 
-**👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
+**👉 检查显示的系统要求是否符合 ClassFabric 运行所需的要求。**
 
-系统应满足以下要求才能运行 ClassIsland：
+系统应满足以下要求才能运行 ClassFabric：
 
 - “GLIBC”部分为系统的 glibc 版本，应该大于或等于 2.28
 - “Arch”为 CPU 架构，应该为 x86_64 或 aarch64（即 ARM64）
@@ -144,15 +122,15 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 在检查完系统配置后，如果您的系统配置满足要求，则可以继续下一步的下载与安装操作。
 
-## 下载 ClassIsland
+## 下载 ClassFabric
 
-前往 [ClassIsland 官网](https://classisland.tech/download)或对应系统的应用市场下载 ClassIsland 是适合内地大多数用户的选择，在本教程中将以从 ClassIsland 官网和从 UOS 应用市场下载 ClassIsland 为例来讲解。
+前往 [ClassFabric 官网](https://cf.ansoukin.top/download)下载 ClassFabric。您也可以在 [GitHub Releases](https://github.com/Ansoukin/ClassFabric/releases) 下载。
 
 ::: tabs#os
 
 @tab Windows
 
-**👉 在浏览器中打开<https://classisland.tech/download>。**
+**👉 在浏览器中打开<https://cf.ansoukin.top/download>。**
 
 此时您应该能看到如下页面：
 
@@ -170,7 +148,7 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 @tab macOS
 
-**👉 在浏览器中打开<https://classisland.tech/download>。**
+**👉 在浏览器中打开<https://cf.ansoukin.top/download>。**
 
 此时您应该能看到如下页面：
 
@@ -184,19 +162,9 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 不出意外的话，您应该会跳转到下载界面并开始下载。等待下载完成后，我们就可以将应用安装到您的设备上了。
 
-@tab 统信 UOS#uos
-
-**👉 在启动器搜索并打开【应用商店】。**
-
-![UOS 在启动器搜索应用商店](image/setup/image-9.png)
-
-**👉 点击搜索框，在应用市场搜索【ClassIsland】，然后选择第一个名为`ClassIsland`的应用下载。**
-
-![在应用商店搜索 ClassIsland](image/setup/image-10.png)
-
 @tab 银河麒麟#kylin
 
-**👉 在浏览器中打开<https://classisland.tech/download>。**
+**👉 在浏览器中打开<https://cf.ansoukin.top/download>。**
 
 此时您应该能看到如下页面：
 
@@ -204,7 +172,7 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 还记得刚刚查看的系统信息吗？您需要根据系统信息中的架构信息下载对应架构的应用。
 
-ClassIsland 在 Linux 下同时支持”便携版“和”安装版“两种打包方式，方便起见，在此我们只介绍”安装版“的下载和安装方法。
+ClassFabric 在 Linux 下同时支持”便携版“和”安装版“两种打包方式，方便起见，在此我们只介绍”安装版“的下载和安装方法。
 
 **👉 如果您的系统属于 x86_64 架构，直接点击 Linux 下的右侧蓝色【下载安装版】按钮下载即可。如果您的系统属于其它架构，则需要点击蓝色【下载安装版】按钮旁的向下箭头展开更多的下载选项，选择对应的架构下载。**
 
@@ -214,7 +182,7 @@ ClassIsland 在 Linux 下同时支持”便携版“和”安装版“两种打�
 
 @tab 其它 Debian 衍生 OS#debian
 
-**👉 在浏览器中打开<https://classisland.tech/download>。**
+**👉 在浏览器中打开<https://cf.ansoukin.top/download>。**
 
 此时您应该能看到如下页面：
 
@@ -222,7 +190,7 @@ ClassIsland 在 Linux 下同时支持”便携版“和”安装版“两种打�
 
 还记得刚刚查看的系统信息吗？您需要根据系统信息中的架构信息下载对应架构的应用。
 
-ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打包方式，方便起见，在此我们只介绍【安装版】的下载和安装方法。
+ClassFabric 在 Linux 下同时支持【便携版】和【安装版】两种打包方式，方便起见，在此我们只介绍【安装版】的下载和安装方法。
 
 **👉 如果您的系统属于 x86_64 架构，直接点击 Linux 下的右侧蓝色【下载安装版】按钮下载即可。如果您的系统属于其它架构，则需要点击蓝色【下载安装版】按钮旁的向下箭头展开更多的下载选项，选择对应的架构下载。**
 
@@ -232,27 +200,27 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 :::
 
-## 安装 ClassIsland
+## 安装 ClassFabric
 
-在下载好 ClassIsland 的安装包后，我们接下来要将其安装到设备上。
+在下载好 ClassFabric 的安装包后，我们接下来要将其安装到设备上。
 
 ::: tabs#os
 
 @tab Windows
 
-在下载完成后，我们一般会得到一个压缩包。我们需要将其解压到一个文件夹中，才能开始使用 ClassIsland。
+在下载完成后，我们一般会得到一个压缩包。我们需要将其解压到一个文件夹中，才能开始使用 ClassFabric。
 
 > [!important]
 > 我们建议您将应用解压到 D 盘等非系统盘的根目录的一个独立的文件夹，如`D:\ClassIsland`中。文件路径最好不要有除了英文字母和数字以外的字符，以免出现奇奇怪怪的问题。
 
 > [!caution]
 >
-> - 不要直接在压缩包内运行 ClassIsland。
+> - 不要直接在压缩包内运行 ClassFabric。
 > - 解压时请解压所有文件
 
 **👉 使用压缩软件，将压缩包内的内容全部解压到一个独立的文件夹中（如`D:\ClassIsland`）。**
 
-如果您下载的是“依赖框架”版本的 ClassIsland，您还需要安装 .NET 运行时。
+如果您下载的是“依赖框架”版本的 ClassFabric，您还需要安装 .NET 运行时。
 
 **👉 双击运行 `ClassIsland.exe`，启动应用。如果出现下图提示，点击【Download it now】按钮，并按照提示说明安装 .NET 运行时。**
 
@@ -262,7 +230,7 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/image-12.png)
+![ClassFabric OOBE](image/setup/image-12.png)
 
 @tab macOS
 
@@ -270,23 +238,11 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 ![安装器](image/setup/7.png)
 
-**👉 安装完成后，在启动台或“应用程序”界面中搜索并启动 ClassIsland。**
+**👉 安装完成后，在启动台或“应用程序”界面中搜索并启动 ClassFabric。**
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/8.png)
-
-@tab 统信 UOS#uos
-
-如果您按照上面的方法从应用商店下载了 ClassIsland，那么 ClassIsland 已经安装好了，接下来我们只需启动 ClassIsland。
-
-**👉 在启动器搜索并启动【ClassIsland】。**
-
-![打开 ClassIsland](image/setup/image-14.png)
-
-如果一切正常，您应该能看到如下窗口：
-
-![ClassIsland OOBE](image/setup/image-15.png)
+![ClassFabric OOBE](image/setup/8.png)
 
 @tab 银河麒麟#kylin
 
@@ -297,13 +253,13 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 ![安装器](image/setup/image-18.png)
 
-**👉 安装完成后，在启动台或“应用程序”界面中搜索并启动 ClassIsland。**
+**👉 安装完成后，在启动台或“应用程序”界面中搜索并启动 ClassFabric。**
 
-![打开 ClassIsland](image/setup/image-21.png)
+![打开 ClassFabric](image/setup/image-21.png)
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/image-19.png)
+![ClassFabric OOBE](image/setup/image-19.png)
 
 @tab 其它 Debian 衍生 OS#debian
 
@@ -313,13 +269,13 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 sudo apt install ./你实际下载的文件名.deb
 ```
 
-**👉 成功执行上述命令后，在应用程序启动器搜索并启动 ClassIsland。**
+**👉 成功执行上述命令后，在应用程序启动器搜索并启动 ClassFabric。**
 
-![打开 ClassIsland](image/setup/image-16.png)
+![打开 ClassFabric](image/setup/image-16.png)
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/image-17.png)
+![ClassFabric OOBE](image/setup/image-17.png)
 
 :::
 
@@ -335,4 +291,4 @@ sudo apt install ./你实际下载的文件名.deb
 
 ![应用主界面](image/setup/image-22.png)
 
-**🎉恭喜！至此您已完成了 ClassIsland 的安装操作。**
+**🎉恭喜！至此您已完成了 ClassFabric 的安装操作。**

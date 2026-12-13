@@ -16,8 +16,8 @@ Compress-Archive -Path "（你的插件编译输出目录，如 E:\xxx\MyPlugin\
 
 @tab 手动打包
 
-1. 将您的插件加载到 ClassIsland 中。
-2. 在 ClassIsland 中打开[【应用设置】->【插件】](classisland://app/settings/classisland.plugins)。
+1. 将您的插件加载到 ClassFabric 中。
+2. 在 ClassFabric 中打开[【应用设置】->【插件】](classisland://app/settings/classisland.plugins)。
 3. 选择要打包的插件，点击插件详细界面的【更多选项…（右上角三个点）】，点击【打包插件…】
 
     ![1722514478099](image/publishing/1722514478099.png)

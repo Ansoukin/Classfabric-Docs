@@ -11,12 +11,12 @@ tag:
 # Uri 导航
 
 ::: info
-本文章主要讲述用户如何使用 Uri 导航。如果您想了解在 ClassIsland 注册自定义 Uri 的方法，请参阅[开发 Uri 导航](../dev/uri-navigation.md)。
+本文章主要讲述用户如何使用 Uri 导航。如果您想了解在 ClassFabric 注册自定义 Uri 的方法，请参阅[开发 Uri 导航](../dev/uri-navigation.md)。
 :::
 
-ClassIsland 支持在应用内通过 Uri 进行导航，同时也在系统注册 Url 协议，从外部调用 ClassIsland 的各项功能。
+ClassFabric 支持在应用内通过 Uri 进行导航，同时也在系统注册 Url 协议，从外部调用 ClassFabric 的各项功能。
 
-ClassIsland 默认的 Uri 导航协议是 `classisland://`。应用内置的导航路径在 `classisland://app/` 下，插件扩展的导航路径一般在 `classisland://plugins/` 下。
+ClassFabric 默认的 Uri 导航协议是 `classisland://`。应用内置的导航路径在 `classisland://app/` 下，插件扩展的导航路径一般在 `classisland://plugins/` 下。
 
 ## 注册 Url 协议
 
@@ -48,7 +48,7 @@ classisland://app/settings/{page}/[...]
 | -- | -- | -- |
 | page | `string` | 要导航到的设置页面 id |
 
-您可以通过修改 `page` 参数导航到指定的设置页面。以下为 ClassIsland 内置的设置页面以及其对应的 `category` 参数值。
+您可以通过修改 `page` 参数导航到指定的设置页面。以下为 ClassFabric 内置的设置页面以及其对应的 `category` 参数值。
 
 | 页面 | 值 | 类型 |
 | -- | -- | -- |
@@ -63,7 +63,7 @@ classisland://app/settings/{page}/[...]
 | 存储 | storage | 内置 |
 | 隐私 | privacy | 内置 |
 | 插件 | classisland.plugins | 扩展 |
-| 关于 ClassIsland | about | 关于 |
+| 关于 ClassFabric | about | 关于 |
 | 测试页面 | test-settings-page | 调试 |
 | 调试 | debug | 调试 |
 | 笔刷 | debug_brushes | 调试 |

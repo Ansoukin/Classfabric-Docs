@@ -26,8 +26,8 @@ Compress-Archive -Path "（你的插件编译输出目录，如 E:\xxx\MyPlugin\
 
 @tab 手动打包
 
-1. 将您的插件加载到 ClassIsland 中。
-2. 在 ClassIsland 中打开[【应用设置】->【插件】](classisland://app/settings/classisland.plugins)。
+1. 将您的插件加载到 ClassFabric 中。
+2. 在 ClassFabric 中打开[【应用设置】->【插件】](classisland://app/settings/classisland.plugins)。
 3. 选择要打包的插件，点击插件详细界面的【更多选项…（右上角三个点）】，点击【打包插件…】
 
     ![1722514478099](image/publishing/1722514478099.png)
@@ -66,7 +66,7 @@ Compress-Archive -Path "（你的插件编译输出目录，如 E:\xxx\MyPlugin\
 | artifactName | `string` | 否 | 指定插件 Release 中给用户要下载的插件包的工件名称，否则索引生成器将匹配第一个以`.cipx`为后缀的工件 | `plugin.cipx` |
 | tagPattern | `string` | 否 | 查找最新发行版时要匹配的 Tag 模式。如果设置，将查找匹配符合这个模式的 Tag，否则将使用最新的符合格式的 Tag | `1.*.*.*` |
 | version | `string` | 是 | 插件版本号 | `1.0.0.0` |
-| apiVersion | `string` | 是 | 指定插件所支持的最低插件加载器版本。ClassIsland 2.0起将拒绝加载此字段低于`2.0.0.0`的插件。 | `2.0.0.0` |
+| apiVersion | `string` | 是 | 指定插件所支持的最低插件加载器版本。ClassFabric 2.0起将拒绝加载此字段低于`2.0.0.0`的插件。 | `2.0.0.0` |
 | author | `string` | 是 | 插件作者 | `无名氏` | 
 | supportedOSPlatforms | `List` | 否 | 插件所支持的操作系统平台。倘若在未声明所支持的操作系统平台上浏览此插件，则在插件市场上浏览时和安装时会显示一条警告信息，但不会阻止用户安装。若此字段未声明，则在Windows、Linux、macOS平台上不显示警告。 | `[Windows, Linux, OSX]` |
 
@@ -126,11 +126,11 @@ supportedOSPlatforms:
 
 上传完成后，需要向源仓库发起 PR。您的插件将被审核，插件审核通过后即可进入插件市场。相关的下载信息将根据插件清单中的信息添加到插件源中。
 
-## 同时发布兼容 ClassIsland 1.x 和 ClassIsland 2.x 的插件
+## 同时发布兼容 ClassIsland 1.x 和 ClassFabric 2.x 的插件
 
 您可以在将您的插件清单文件添加到 2.x 插件索引目录[`index/plugins-v2`](https://github.com/ClassIsland/PluginIndex/tree/main/index/plugins-v2)的同时将您的插件索引清单文件添加到 1.x 的索引目录[`index/plugins`](https://github.com/ClassIsland/PluginIndex/tree/main/index/plugins)中，实现同时在 1.x 和 2.x 的插件市场上架您的插件。
 
-如果您同时在 Releases 中发布了面向 2.x 版本的 ClassIsland 插件，为了在 1.x 的版本的 ClassIsland 插件市场中下载到支持 1.x ClassIsland 版本的插件，您可能也需要在 1.x 插件索引中的插件清单中指定 `tagPattern` 属性，告诉索引生成器要使用的 Release。例如：
+如果您同时在 Releases 中发布了面向 2.x 版本的 ClassFabric 插件，为了在 1.x 的版本的 ClassFabric 插件市场中下载到支持 1.x ClassFabric 版本的插件，您可能也需要在 1.x 插件索引中的插件清单中指定 `tagPattern` 属性，告诉索引生成器要使用的 Release。例如：
 
 ```yaml title="classisland.example.yml" hl_lines="10"
 id: classisland.example
