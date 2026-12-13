@@ -18,6 +18,9 @@ category:
 
 - [基本](basic.md)
 - [外观设置](appearence.md)
+- [基本设置](general.md)
+- [时钟与时间同步](clock.md)
+- [更新](update.md)
 - **[档案设置](profile/README.md)**
     - [课表](profile/classplan.md)
     - [时间表](profile/time-layout.md)

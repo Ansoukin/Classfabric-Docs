@@ -43,6 +43,9 @@ export const zhSidebar = sidebar({
         "setup.md",
         "basic.md",
         "appearence.md",
+        "general.md",
+        "clock.md",
+        "update.md",
         {
           text: "档案设置",
           collapsible: true,
