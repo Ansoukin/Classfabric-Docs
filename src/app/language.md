@@ -29,4 +29,4 @@ ClassFabric 支持更改应用的显示语言。
 
 ## 参与翻译
 
-ClassFabric 的多语言翻译由 Crowdin 托管。您可以在【应用设置】→【通用】的 **“界面语言”** 处点击 **“贡献译文”** 参与翻译。
+ClassFabric 的界面翻译通过 [Weblate](https://hosted.weblate.org/engage/classfabric/) 进行，简体中文为源语言，欢迎参与英文与繁体中文的翻译。您可以访问 [Weblate 项目页](https://hosted.weblate.org/projects/classfabric/)，选择组件后在线翻译。目前已接入主界面，其余部分将陆续接入。

@@ -8,7 +8,7 @@
 
 要在本地进行开发，**您需要安装以下负载和工具**：
 
-- [.NET 8.0 SDK](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)
+- [.NET 10.0 SDK](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)
 - [JetBrains Rider（建议）](https://www.jetbrains.com/zh-cn/rider/) 或 [Visual Studio 2022](https://visualstudio.microsoft.com/)，包括【.NET 桌面开发】工作负载
 - [Git](https://git-scm.com/)
 - [Powershell Core](https://github.com/PowerShell/PowerShell)
@@ -27,19 +27,19 @@ Release 版本的构建无法使用热重载（包括 XAML 热重载）功能，
 @tab HTTP
 
 ```shell
-git clone https://github.com/ClassIsland/ClassIsland.git
+git clone https://github.com/Ansoukin/ClassFabric.git
 ```
 
 @tab SSH
 
 ```shell
-git clone git@github.com:ClassIsland/ClassIsland.git
+git clone git@github.com:Ansoukin/ClassFabric.git
 ```
 
 @tab GitHub CLI
 
 ```shell
-gh repo clone ClassIsland/ClassIsland
+gh repo clone Ansoukin/ClassFabric
 ```
 
 :::
@@ -47,7 +47,7 @@ gh repo clone ClassIsland/ClassIsland
 克隆完成后，运行以下命令进入 ClassFabric 源代码目录。
 
 ``` shell
-cd ClassIsland
+cd ClassFabric
 ```
 
 仓库中包含了子模块。要正常编译 ClassFabric，还需要在克隆后和每次更新代码后运行以下命令初始化子模块：
@@ -56,11 +56,11 @@ cd ClassIsland
 git submodule update --init --recursive
 ```
 
-克隆仓库后，默认处于 master 分支上，对应 ClassFabric 的稳定版本。建议在稳定版本的基础上开发插件，以获得较好的兼容性。如果您想签出到特定版本上，请使用对应版本的标签名（如 `1.5.0.2`）。
+克隆仓库后，默认处于仓库的默认分支上。建议在已发布的版本标签的基础上开发插件，以获得较好的兼容性。如果您想签出到特定版本上，请使用对应版本的标签名（如 `1.5.0.2`）。
 
 ``` shell
 # 如果要签出到某个版本上，请使用标签名：
-git checkout 1.5.0.2
+git checkout <标签名>
 ```
 
 > [!caution]
@@ -75,7 +75,7 @@ git checkout 1.5.0.2
 > [!warning]
 > 运行此脚本后，请重启 Visual Studio 等开发工具，以更新相关环境变量。
 
-这个脚本会自动清理上次的构建，进行构建并设置相关的环境变量。这样就获得了 ClassFabric 的 Debug 构建。构建默认输出在 `（项目文件夹\ClassIsland.Desktop\bin\Debug\net8.0-windows）`下。
+这个脚本会自动清理上次的构建，进行构建并设置相关的环境变量。这样就获得了 ClassFabric 的 Debug 构建。构建默认输出在 `（项目文件夹\ClassIsland.Desktop\bin\Debug）`下。
 
 ## 更新
 

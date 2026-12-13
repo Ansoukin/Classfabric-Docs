@@ -7,7 +7,7 @@
 
 ## 安装 IPC 库
 
-您需要在您的项目中安装 `ClassIsland.Shared.Ipc` 包来使用 IPC 相关功能。此包需要 .NET Framework 4.7.2 及以上的版本或 .NET 8 及以上的版本。
+您需要在您的项目中安装 `ClassIsland.Shared.Ipc` 包来使用 IPC 相关功能。此包需要 .NET Framework 4.7.2 及以上的版本或 .NET 10 及以上的版本。
 
 ## IPC 客户端
 

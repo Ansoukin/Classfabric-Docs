@@ -9,14 +9,14 @@
 
 对于 Windows PC，要在本地进行开发，**您需要安装以下负载和工具**：
 
-- [.NET 8.0 SDK](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)
+- [.NET 10.0 SDK](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)
 - [JetBrains Rider（建议）](https://www.jetbrains.com/zh-cn/rider/) 或 [Visual Studio 2022](https://visualstudio.microsoft.com/)，包括【.NET 桌面开发】工作负载
 - [Git](https://git-scm.com/)
 - [Powershell Core](https://github.com/PowerShell/PowerShell)
 
 对于 Mac，要在本地进行开发，**您需要安装以下负载和工具**：
 
-- [.NET 8.0 SDK](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)
+- [.NET 10.0 SDK](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)
 - [Visual Studio Code](https://code.visualstudio.com) 或 [JetBrains Rider](https://www.jetbrains.com/zh-cn/rider/)
 - [Xcode 及命令行工具](https://developer.apple.com/cn/xcode/resources/)
 - .NET macOS 工作负荷
@@ -32,19 +32,19 @@
 @tab HTTP
 
 ```shell
-git clone https://github.com/ClassIsland/ClassIsland.git
+git clone https://github.com/Ansoukin/ClassFabric.git
 ```
 
 @tab SSH
 
 ```shell
-git clone git@github.com:ClassIsland/ClassIsland.git
+git clone git@github.com:Ansoukin/ClassFabric.git
 ```
 
 @tab GitHub CLI
 
 ```shell
-gh repo clone ClassIsland/ClassIsland
+gh repo clone Ansoukin/ClassFabric
 ```
 :::
 
@@ -73,8 +73,8 @@ git submodule update --init --recursive
 
 以上操作只用进行一次。在执行完上述操作后，可以按照下述步骤在 Visual Studio 里正常编译和运行 ClassFabric 了。
 
-1. 在 Visual Studio 中打开解决方案 `ClassIsland.sln`
-2. 将项目 `ClassIsland` 设置为启动项目
+1. 在 Visual Studio 中打开解决方案 `ClassFabric.sln`
+2. 将项目 `ClassIsland.Desktop` 设置为启动项目
 3. 点击【启动】即可编译项目，并开始调试。
 
 
@@ -84,13 +84,13 @@ git submodule update --init --recursive
 > [!tip]
 > 在较新版本的 macOS 上，运行脚本可能需要授予访问权限。
 
-导航到``/ClassIsland/tools/plugin``，运行``build_macos.command``
+导航到`tools/plugin`，运行``build_macos.command``
 
 脚本配置安装所需的环境。
 
 安装环境配置完成后，可以在 Visual Studio Code 或 JetBrains Rider 中正常编译和运行 ClassFabric。
 
-1. 在 Visual Studio Code 或 JetBrains Rider 中打开解决方案 `ClassIsland.Filter.MacOs.slnf`
+1. 在 Visual Studio Code 或 JetBrains Rider 中打开解决方案 `ClassFabric.Filter.MacOs.slnf`
 
 2. 修改、编译与运行代码
 
