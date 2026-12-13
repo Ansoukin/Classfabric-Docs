@@ -56,7 +56,7 @@ CardKit 是用来搭建卡片面板内容的一组控件。它们位于 `ClassIs
 
 ## ChipGroup
 
-自动换行的胶囊列表，条目需要有 `Label` 属性。
+自动换行的胶囊列表。控件通过反射读取条目的 `Label` 属性作为显示文字。条目是字符串时直接显示原文，条目没有 `Label` 属性时回退为 `ToString()` 的结果（例如 record 会显示成 `Chip { Value = … }`），请确保绑定的数据类型有 `Label` 属性。
 
 ```xml
 <ci:ChipGroup ItemsSource="{Binding Presets}" SelectedItem="{Binding Preset}"/>
@@ -68,7 +68,7 @@ CardKit 是用来搭建卡片面板内容的一组控件。它们位于 `ClassIs
 
 ## PreviewGrid 与 PreviewCard
 
-用来预览“接下来会发生什么”。`PreviewGrid` 每行固定显示 3 列，其中放置 `PreviewCard`。
+用来预览“接下来会发生什么”。`PreviewGrid` 每行固定显示 3 列，没有可调整列数的属性，其中放置 `PreviewCard`。
 
 | `PreviewCard` 属性 | 说明 |
 | --- | --- |

@@ -28,8 +28,15 @@ python tools/automation/check-editors.py
 | R6 | W | 直接写字号。 |
 | R7 | E | 在构造函数中读取 `Settings`。 |
 | R8 | E | 泛型基类缺少 `x:TypeArguments`。 |
+| R9 | E | 在样式的 `Setter` 里用 `DynamicResource` 设置 `Theme`，这样不会生效。 |
+| R10 | W | `x:Name` 与 CardKit 控件的类名相同，代码后置中会被解析为类型名（CS0120）。 |
+| R11 | W | 使用图标裸码点，容易取到相邻区段的相似图标，请改用图标名。 |
 
 在确有必要的行末尾写上 `CUSTOM: 原因` 注释，可以让脚本跳过这一行，详见[自定义面板与头部](./custom.md)。脚本是基于文本匹配的，可能出现漏报和误报，它不能代替人工评审。
+
+## 图标
+
+图标请使用 `FluentIconKind` 的枚举名，不要使用裸码点。映射表是 `ClassIsland.Core/Assets/Fonts/FluentSystemIcons-Resizable.json`，键名 `ic_fluent_<name>_20_regular` 对应枚举成员 `<Name>Regular`，例如 `ic_fluent_error_circle_20_filled` 对应 `ErrorCircleFilled`。在 XAML 中用 `{ci:FI 枚举名}`，在代码中用 `FluentIconKind.枚举名`。
 
 ## 生成脚本
 

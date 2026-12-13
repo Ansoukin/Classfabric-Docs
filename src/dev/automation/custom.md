@@ -34,6 +34,18 @@ public CardEditorCustom()
 
 完整的示例是 `ClassIsland/Controls/Automation/Gallery/CardEditorCustom.cs`。
 
+## 在自定义控件中使用主题和面板
+
+自定义控件需要套用主题资源时，请在构造函数中设置 `Theme`。在样式的 `Setter` 里用 `DynamicResource` 设置 `Theme` 不会生效，因为它在资源字典就绪之前求值。
+
+```csharp
+this[!ThemeProperty] = new DynamicResourceExtension("ChipListBoxTheme");
+```
+
+`DynamicResourceExtension` 位于 `Avalonia.Markup.Xaml.MarkupExtensions` 命名空间。CardKit 中的 `ChipGroup` 使用 `ChipListBoxTheme`，`ModeStrip` 使用 `TabStripStyle`。
+
+为 `ItemsControl` 指定 `ItemsPanel` 时，不能把控件实例直接放进 `ItemsPanelTemplate`，这样写能够通过编译，运行时却会崩溃。请在 XAML 中声明面板，或者使用每次都会创建新实例的模板，例如 `FuncTemplate<Panel?>`。
+
 ## 使用第 2 级及以上写法的要求
 
 为了保证自定义的界面在不同主题和旧存档下仍然可用，请满足下面几点：

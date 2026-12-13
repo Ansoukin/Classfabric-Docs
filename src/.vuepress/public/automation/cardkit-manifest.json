@@ -70,11 +70,12 @@
     },
     "ChipGroup": {
       "use": "常用值(单选)或星期几(多选 SelectionMode=Multiple,Toggle)",
-      "item_requires": "Label 属性"
+      "item_requires": "Label 属性（通过反射读取作为显示文字）；条目没有 Label 时回退为 ToString()，字符串条目直接显示原文"
     },
     "PreviewGrid": {
       "use": "预览接下来会发生什么，每行固定 3 列，最多 3 项",
-      "item": "PreviewCard(Caption, Value, Footnote, IsPrimary)"
+      "item": "PreviewCard(Caption, Value, Footnote, IsPrimary)",
+      "columns": "固定 3 列，没有可调整的属性"
     },
     "CardFooter": {
       "use": "底栏：左操作右信息",
@@ -119,17 +120,36 @@
   },
   "forbidden": [
     "硬编码十六进制颜色",
-    "自己画头部按钮、展开箭头、面板外框(除非 Frameless 并写 CUSTOM 说明)",
+    "自行绘制头部按钮、展开箭头、面板外框(除非 Frameless 并写 CUSTOM 说明)",
     "遍历可视树找宿主槽位",
     "构造函数里读 Settings",
     "无效值写回 Settings",
     "打开条目时改写已有值",
-    "修改 ClassIsland.Core.* 已有公开类型的签名"
+    "修改 ClassIsland.Core.* 已有公开类型的签名",
+    "在样式 Setter 里用 DynamicResource 设置 Theme（不会生效，应在控件构造函数中设置）",
+    "图标裸码点（用 FluentIconKind 枚举名）",
+    "x:Name 与 CardKit 控件类名相同",
+    "把控件实例直接放进 ItemsPanelTemplate（编译通过，运行时崩溃）"
   ],
   "custom_policy": "允许进阶写法，但必须: 1 仍实现 ICardEditor 并写 Summary; 2 颜色用主题资源; 3 在违规行写 `CUSTOM: 原因` 注释; 4 在画廊里看过深浅色; 5 通过 tools/automation/check-editors.py",
   "tools": {
     "scaffold": "python tools/automation/new-editor.py <action|trigger> <ControlName> <SettingsType>",
-    "lint": "python tools/automation/check-editors.py [files]"
+    "lint": "python tools/automation/check-editors.py [files]",
+    "lint_rules": "R1 硬编码颜色 R2 查找宿主可视树 R3 大缩进 R4 自行构造摘要按钮 R5 自绘外框 R6 字号 R7 构造函数读取 Settings R8 缺少 x:TypeArguments R9 样式 Setter 设置 Theme R10 x:Name 与控件类名相同 R11 图标裸码点"
   },
-  "gallery": "ClassIsland/Controls/Automation/Gallery/CardKitGallery 与 CardEditorRecipe(标准写法) 与 CardEditorCustom(进阶写法)"
+  "gallery": "ClassIsland/Controls/Automation/Gallery/CardKitGallery 与 CardEditorRecipe(标准写法) 与 CardEditorCustom(进阶写法)",
+  "lifecycle": {
+    "OnSettingsAttached": "由宿主取得设置控件时通过 EnsureAttached() 调用，同一设置对象只执行一次；控件进入可视树时同样会调用 EnsureAttached()，先到者执行，后到者跳过。收起的面板不在可视树中，因此不要把定时器等需要随可视树启停的资源放进 OnSettingsAttached。",
+    "ICardEditor.EnsureAttached": "默认接口方法，默认实现为空，由步骤行调用；不继承基类、自行实现 ICardEditor 的控件不受影响。"
+  },
+  "theme_rule": "自定义控件需要主题资源时，在构造函数中写 this[!ThemeProperty] = new DynamicResourceExtension(\"键\")（命名空间 Avalonia.Markup.Xaml.MarkupExtensions）。ChipGroup 使用 ChipListBoxTheme，ModeStrip 使用 TabStripStyle。",
+  "api_namespaces": {
+    "说明": "来自实际编译修复，Avalonia 12 下的命名空间",
+    "PseudoClasses.Set": "Avalonia.Controls",
+    "AutomationLiveSetting": "Avalonia.Automation",
+    "TabStrip": "Avalonia.Controls.Primitives",
+    "DynamicResourceExtension": "Avalonia.Markup.Xaml.MarkupExtensions",
+    "SetTextAsync（剪贴板扩展方法）": "Avalonia.Input.Platform.ClipboardExtensions"
+  },
+  "icons": "使用 FluentIconKind 枚举名，键名 ic_fluent_<name>_20_regular 对应枚举成员 <Name>Regular；映射表为 ClassIsland.Core/Assets/Fonts/FluentSystemIcons-Resizable.json"
 }

@@ -14,8 +14,11 @@ category:
 public interface ICardEditor
 {
     CardState Card { get; }
+    void EnsureAttached() { }   // 默认实现为空，由步骤行调用
 }
 ```
+
+`EnsureAttached()` 是带有默认实现的接口方法。继承基类时不需要关心它；自行实现 `ICardEditor`、不继承基类的控件也不受影响。
 
 `CardState` 是一个支持属性通知的对象，由设置控件写入，步骤行读取。
 
@@ -49,9 +52,10 @@ public interface ICardEditor
 ## 生命周期
 
 1. 用户添加条目，或者存档中包含这个条目时，程序创建设置控件，并反序列化出设置对象。
-2. 控件进入可视树后，基类调用 `OnSettingsAttached()`。同一个设置对象只会调用一次。
-3. 控件因为滚动或重新布局离开、再进入可视树时，不会重复调用 `OnSettingsAttached()`。需要随可视树启停的资源，例如定时器，请分别在 `OnAttachedToVisualTree` 和 `OnDetachedFromVisualTree` 中处理。
-4. 用户更换条目类型时，旧控件会被丢弃，新控件重新从第 1 步开始。
+2. 步骤行取得设置控件后，立即调用它的 `EnsureAttached()`，基类据此调用 `OnSettingsAttached()`。因此面板收起时，摘要也已经设置好，不需要等到用户展开。
+3. 控件进入可视树时，基类同样会调用 `EnsureAttached()`。同一个设置对象只会执行一次 `OnSettingsAttached()`，先到的调用执行，后到的调用跳过。
+4. 收起的面板不参与渲染，控件不在可视树中。需要随可视树启停的资源，例如定时器，请分别在 `OnAttachedToVisualTree` 和 `OnDetachedFromVisualTree` 中处理，不要放进 `OnSettingsAttached()`。
+5. 用户更换条目类型时，旧控件会被丢弃，新控件重新从第 1 步开始。
 
 在构造函数中，`Settings` 的值是 `null`，请不要在构造函数里读取它。
 
