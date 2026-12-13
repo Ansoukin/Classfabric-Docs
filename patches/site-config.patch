@@ -1,0 +1,78 @@
+diff --git a/src/.vuepress/config.ts b/src/.vuepress/config.ts
+index 3a6640e..127a72d 100644
+--- a/src/.vuepress/config.ts
++++ b/src/.vuepress/config.ts
+@@ -7,13 +7,13 @@ export default defineUserConfig({
+   locales: {
+     "/": {
+       lang: "zh-CN",
+-      title: "ClassIsland 文档",
+-      description: "ClassIsland 的文档",
++      title: "ClassFabric 文档",
++      description: "ClassFabric 的文档",
+     },
+     "/en-us/": {
+       lang: "en-US",
+-      title: "ClassIsland Documentation",
+-      description: "documentation of ClassIsland",
++      title: "ClassFabric Documentation",
++      description: "documentation of ClassFabric",
+     },
+   },
+   theme
+diff --git a/src/.vuepress/sidebar/zh.ts b/src/.vuepress/sidebar/zh.ts
+index 643e8c5..c9df36e 100644
+--- a/src/.vuepress/sidebar/zh.ts
++++ b/src/.vuepress/sidebar/zh.ts
+@@ -176,6 +176,22 @@ export const zhSidebar = sidebar({
+             "iconexpr.md",
+           ]
+         },
++        {
++          text: "自动化界面",
++          collapsible: true,
++          prefix: "automation/",
++          children: [
++            "README.md",
++            "create-editor.md",
++            "card-editor.md",
++            "cardkit.md",
++            "layout.md",
++            "custom.md",
++            "ai-agent.md",
++            "tools.md",
++            "migrate.md",
++          ],
++        },
+         "events.md",
+         "uri-navigation.md",
+         "components.md",
+diff --git a/src/.vuepress/theme.ts b/src/.vuepress/theme.ts
+index 7f63fce..4959744 100644
+--- a/src/.vuepress/theme.ts
++++ b/src/.vuepress/theme.ts
+@@ -39,9 +39,7 @@ export default hopeTheme({
+ 
+       //  autocorrect-disable
+       footer: "Copyright (c) 2026 ClassIsland | " +
+-          '本文档以 CC BY-NC-SA 4.0 许可协议授权。' + 
+-          '<br/>' +
+-          '<a href="https://beian.miit.gov.cn/" target="_blank">津ICP备2025035356号</a>',
++          '本文档以 CC BY-NC-SA 4.0 许可协议授权。',
+       //  autocorrect-enable
+ 
+       displayFooter: true,
+diff --git a/src/en-us/README.md b/src/en-us/README.md
+index 5b56b8a..74085eb 100644
+--- a/src/en-us/README.md
++++ b/src/en-us/README.md
+@@ -25,9 +25,6 @@ actions:
+ copyright: false
+ footer: |
+   This document is licensed under CC BY-NC-SA 4.0.
+-  <br/>
+-  <img src="https://www.beian.gov.cn/img/new/gongan.png" >
+-  <a href="https://beian.miit.gov.cn/" target="_blank" >津ICP备2025035356号</a>
+ ---
+ :::warning
+ This document is currently not maintained. If you need reference, please refer to the Chinese version.
