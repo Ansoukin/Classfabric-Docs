@@ -56,13 +56,17 @@ classisland://app/settings/{page}/[...]
 | 组件 | components | 内置 |
 | 外观 | appearance | 内置 |
 | 提醒 | notification | 内置 |
+| 实时通知 | realtime-notifications | 内置 |
 | 窗口 | window | 内置 |
+| 界面 | interface | 内置 |
+| 时钟 | clock | 内置 |
 | 天气 | weather | 内置 |
 | 更新 | update | 内置 |
 | 自动化 | automation | 内置 |
 | 存储 | storage | 内置 |
 | 隐私 | privacy | 内置 |
 | 插件 | classisland.plugins | 扩展 |
+| 主题 | classisland.themes | 扩展 |
 | 关于 ClassFabric | about | 关于 |
 | 测试页面 | test-settings-page | 调试 |
 | 调试 | debug | 调试 |
