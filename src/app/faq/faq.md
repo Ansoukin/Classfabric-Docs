@@ -8,7 +8,7 @@ ClassFabric 会在 Github Releases 发布新版本的“测试版本”（“预
 
 如果遇到本页面未提到的问题，您还可以在[Github Discussions](https://github.com/ClassIsland/ClassIsland/discussions)里看看有没有类似的提问。
 
-如果该问题此前从未被提及，请您辨别该问题是【程序bug所致】、【操作不当或不会操作所致】、【程序功能缺乏优化补充所致】中的哪一种，并分别在[【Issues — Bug反馈】](https://github.com/ClassIsland/ClassIsland/issues/new?template=BugReport.yml)、[【Discussions — Q&A】](https://github.com/ClassIsland/ClassIsland/discussions/new?category=q-a)、[【Issues — 功能请求】](https://github.com/ClassIsland/ClassIsland/issues/new?template=FeatureRequest.yml)提出。
+如果该问题此前从未被提及，请您辨别该问题是程序 Bug 所致，还是程序功能缺乏优化补充所致，并分别在[【Issues — Bug反馈】](https://github.com/Ansoukin/ClassFabric/issues/new?template=BugReport.yml)和[【Issues — 功能请求】](https://github.com/Ansoukin/ClassFabric/issues/new?template=FeatureRequest.yml)提出。
 
 :::
 
@@ -41,17 +41,6 @@ ClassFabric 会在 Github Releases 发布新版本的“测试版本”（“预
 ![1732330758619](image/faq/1732330758619.png)
 
 产生这种情况的原因是 ClassFabric 所在的窗口段低于这些应用，或者是这些窗口也拥有置顶状态。您可以通过安装[UIAccess 提权](https://github.com/HelloWRC/GrantUiAccess)插件来解决这个问题。
-
-## 界面
-
-### 在打开某些界面（如外观设置）时界面冻结
-
-这个问题和 WPF 的渲染机制有关，通常在切换桌面（如锁屏、显示 UAC 弹窗、切换用户等）后发生。目前没有比较好的方法从根源上解决这个问题。您可以通过重启应用解决这个问题。
-
-详细讨论见[#172](https://github.com/ClassIsland/ClassIsland/issues/172)。
-
-> [!note]
-> 有些时候让前台窗口进入全屏也能解决这个问题。
 
 ## 配置文件
 

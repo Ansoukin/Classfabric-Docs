@@ -17,11 +17,12 @@ category:
 您可以通过阅读本帮助文档来快速上手本应用。建议您按照以下顺序学习软件的基本功能：
 
 - [基本](basic.md)
+- [外观设置](appearence.md)
 - **[档案设置](profile/README.md)**
     - [课表](profile/classplan.md)
     - [时间表](profile/time-layout.md)
     - [科目](profile/subject.md)
-- [组件](component.md)
+- [组件](component/README.md)
 - [提醒](notifications.md)
 - [天气](weather.md)
 - [自动化](automation.md)
@@ -43,4 +44,4 @@ category:
 
 ## 问题反馈
 
-如果您在使用的过程中遇到了 Bug，或者对本项目有任何的建议，可以在[这里](https://github.com/HelloWRC/ClassIsland/issues)提交 Issue。
+如果您在使用的过程中遇到了 Bug，或者对本项目有任何的建议，可以在[这里](https://github.com/Ansoukin/ClassFabric/issues)提交 Issue。
