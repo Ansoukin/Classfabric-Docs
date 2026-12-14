@@ -56,7 +56,6 @@ classisland://app/settings/{page}/[...]
 | 组件 | components | 内置 |
 | 外观 | appearance | 内置 |
 | 提醒 | notification | 内置 |
-| 实时通知 | realtime-notifications | 内置 |
 | 窗口 | window | 内置 |
 | 界面 | interface | 内置 |
 | 时钟 | clock | 内置 |

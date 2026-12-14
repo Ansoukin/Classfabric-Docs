@@ -45,6 +45,8 @@ export const zhSidebar = sidebar({
         "appearence.md",
         "interface.md",
         "privacy.md",
+        "themes.md",
+        "refreshing.md",
         "general.md",
         "clock.md",
         "update.md",

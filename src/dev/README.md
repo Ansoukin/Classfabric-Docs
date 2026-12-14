@@ -23,7 +23,7 @@ ClassFabric 使用了如下技术栈。在参与 ClassFabric 开发或为 ClassF
 
 - 本开发文档；
 - [ClassIsland 源代码](https://github.com/ClassIsland/ClassIsland)：ClassFabric 源码在开发插件时还是很有参考价值的，可以增加对 API 的理解。
-- [FluentAvalonia 的文档](https://amwx.github.io/FluentAvaloniaDocs/)和[源代码](hhttps://github.com/ClassIsland/ClassIsland)：这些资源在进行主题自定义时是很有用的；
+- [FluentAvalonia 的文档](https://amwx.github.io/FluentAvaloniaDocs/)和[源代码](https://github.com/ClassIsland/ClassIsland)：这些资源在进行主题自定义时是很有用的；
 - FluentAvalonia Demo 应用：这个应用可以快速查阅 FluentAvalonia 的控件，在开发时还是比较方便的。
 
 如果您打算向 ClassFabric 做出代码贡献，**请务必先阅读 [贡献指南](https://github.com/ClassIsland/ClassIsland/blob/master/CONTRIBUTING.md)。**
