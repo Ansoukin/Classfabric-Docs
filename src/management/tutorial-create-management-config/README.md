@@ -69,7 +69,7 @@
 这就是一个最基础的清单文件了。这个文件说明了服务器类型是静态托管的，服务的核心版本是 `2.0.0.0`，并且说明了组织名称。我们之后会根据需要逐渐完善这个文件。
 
 ::: tip
-您可以试着根据[集控配置文档](configure.md#mgmt-manifest)中的说明修改`OrganizationName`字段，设置自定义的组织名。
+您可以试着根据[集控配置文档](../configure.md#mgmt-manifest)中的说明修改`OrganizationName`字段，设置自定义的组织名。
 :::
 
 **👉️在编辑器【Git】工具窗口中提交更改。**
@@ -101,7 +101,7 @@
 ![1715487543978](../image/tutorial-create-management-config/1715487543978.png)
 
 ::: tip
-如果您先前已经完成欢迎向导，您可以[根据此处的文档](connect-to-mgmt-server.md)来加入集控。
+如果您先前已经完成欢迎向导，您可以[根据此处的文档](../connect-to-mgmt-server.md)来加入集控。
 :::
 
 此时会弹出集控加入界面，并自动加载了我们刚刚放置在应用目录下的`ManagementPreset.json`文件。您可以点击【浏览】按钮选择其它的配置文件。
@@ -170,7 +170,7 @@ ID 在此处可以标识 ClassFabric 实例。在后续的实际应用中，您�
 }
 ```
 
-在我们刚刚添加的内容中，包含了 3 个 url，以及对应 url 的版本。这些 url 分别指向我们存储到 GitHub 仓库上的科目、时间表和课表信息。这些字段被称为[`ReVersionString`](configure.md#reversionstring)，可以存储 url 和对应 url 的版本。在 ClassFabric 拉取清单时，只有在检测到 url 版本比本地存储的版本更新时，才会更新相关数据。
+在我们刚刚添加的内容中，包含了 3 个 url，以及对应 url 的版本。这些 url 分别指向我们存储到 GitHub 仓库上的科目、时间表和课表信息。这些字段被称为[`ReVersionString`](../configure.md#reversionstring)，可以存储 url 和对应 url 的版本。在 ClassFabric 拉取清单时，只有在检测到 url 版本比本地存储的版本更新时，才会更新相关数据。
 
 ::: warning
 在修改这些字段的 url，或者这些字段的 url 指向的内容时，请务必记得增加版本数，否则 ClassFabric 实例可能不会更新这些数据。
@@ -202,7 +202,7 @@ https://example.com/client/TEST/policy.json
 
 我们可以用利用这一个特性，为每一台设备上的 ClassFabric 实例指派不同的 id，以在 ClassFabric 获取清单文件时，通过将清单中 url 中的模板替换成实例的 id 来实现向不同的设备分配不同的课表配置。
 
-要了解更多关于 Url 模板的用法，可以看看[这篇文档](client-identify.md#url-template)。
+要了解更多关于 Url 模板的用法，可以看看[这篇文档](../client-identify.md#url-template)。
 
 **👉️在仓库中新建两个文件夹，分别命名为`TEST`和`HELLO`**
 
@@ -238,7 +238,7 @@ https://example.com/client/TEST/policy.json
 
 **👉️重启 ClassFabric 实例。**
 
-现在我们已经成功地添加了模板。您可以试着先[退出集控](connect-to-mgmt-server.md#exit)，然后再以`HELLO`的 id 加入集控。您可以看到应用已经拉取了不同的课表。
+现在我们已经成功地添加了模板。您可以试着先[退出集控](../connect-to-mgmt-server.md#exit)，然后再以`HELLO`的 id 加入集控。您可以看到应用已经拉取了不同的课表。
 
 在实际情况下，您可以根据需要，在不同的 url 上添加模板。
 
@@ -254,7 +254,7 @@ https://example.com/client/TEST/policy.json
 }
 ```
 
-上面是一个简单的[策略文件](policy.md)，告诉 ClassFabric 应该禁止编辑设置文件。
+上面是一个简单的[策略文件](../policy.md)，告诉 ClassFabric 应该禁止编辑设置文件。
 
 **👉在`manifest.json`中替换以下高亮代码，并将所有 url 中中用户名部分替换成你的 GitHub 用户名。**
 
@@ -292,7 +292,7 @@ https://example.com/client/TEST/policy.json
 
 ![1716004833729](../image/tutorial-create-management-config/1716004833729.png)
 
-您可以进一步阅读[策略文件](policy.md)文档，了解其它的策略配置，并根据需要自定义策略。
+您可以进一步阅读[策略文件](../policy.md)文档，了解其它的策略配置，并根据需要自定义策略。
 
 ## 结语
 
