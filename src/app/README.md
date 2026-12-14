@@ -18,6 +18,8 @@ category:
 
 - [基本](basic.md)
 - [外观设置](appearence.md)
+- [界面设置](interface.md)
+- [隐私设置](privacy.md)
 - [基本设置](general.md)
 - [时钟与时间同步](clock.md)
 - [更新](update.md)

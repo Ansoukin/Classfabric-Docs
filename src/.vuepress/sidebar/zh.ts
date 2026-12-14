@@ -43,6 +43,8 @@ export const zhSidebar = sidebar({
         "setup.md",
         "basic.md",
         "appearence.md",
+        "interface.md",
+        "privacy.md",
         "general.md",
         "clock.md",
         "update.md",
